@@ -1,0 +1,102 @@
+function Set-DattoEDRDeviceGroupsPut {
+<#
+    .SYNOPSIS
+        Replace an existing model instance or insert a new one into the data source / Replace attributes for a model instance and persist it into the data source
+
+    .DESCRIPTION
+        Parameter set [ List ] - The Set-DattoEDRDeviceGroupsPut cmdlet invokes the PUT method of the /api/DeviceGroups endpoint (Replace an existing model instance or insert a new one into the data source)
+
+        Parameter set [ ById ] - The Set-DattoEDRDeviceGroupsPut cmdlet invokes the PUT method of the /api/DeviceGroups/{id} endpoint (Replace attributes for a model instance and persist it into the data source)
+
+        This is a write function. It changes data in DattoEDR. Use -WhatIf to see the request without sending it
+
+    .PARAMETER Data
+        Defines the request body. Accepts a hashtable, an object, or a JSON string
+
+        Model instance data
+
+        Body properties:
+        - createdOn (string)
+        - description (string)
+        - deviceType (object)
+        - id (string)
+        - name (string)
+
+    .PARAMETER Id
+        Model id
+
+    .EXAMPLE
+        Set-DattoEDRDeviceGroupsPut -Data @{} -WhatIf
+
+        Shows the PUT request to the /api/DeviceGroups endpoint without sending it
+
+    .EXAMPLE
+        Set-DattoEDRDeviceGroupsPut -Id '1234567890' -Data @{} -WhatIf
+
+        Shows the PUT request to the /api/DeviceGroups/{id} endpoint without sending it
+
+    .NOTES
+        Endpoint : PUT /api/DeviceGroups
+        Endpoint : PUT /api/DeviceGroups/{id}
+
+    .LINK
+        https://celerium.github.io/Celerium.DattoEDR/site/DeviceGroup/Set-DattoEDRDeviceGroupsPut.html
+#>
+
+    [CmdletBinding(DefaultParameterSetName = 'List', SupportsShouldProcess = $true, ConfirmImpact = 'High')]
+    [Alias('Set-DattoEDRDeviceGroupsByIdPut')]
+    param (
+        [Parameter(Mandatory = $true, Position = 0, ValueFromPipelineByPropertyName = $true, ParameterSetName = 'ById')]
+        [ValidateNotNullOrEmpty()]
+        [string]$Id,
+
+        [Parameter(Mandatory = $true, ParameterSetName = 'List')]
+        [Parameter(Mandatory = $true, ParameterSetName = 'ById')]
+        [object]$Data
+    )
+
+    begin {
+
+        $FunctionName   = $MyInvocation.InvocationName
+        $ParameterName  = $FunctionName + '_Parameters' -replace '-','_'
+
+    }
+
+    process {
+
+        Write-Verbose "[ $FunctionName ] - Running the [ $($PSCmdlet.ParameterSetName) ] parameterSet"
+
+        $HasData = $false
+        $RequestData = $null
+
+        switch ($PSCmdlet.ParameterSetName) {
+            'ById' {
+                $ResourceUri = "/api/DeviceGroups/$([System.Uri]::EscapeDataString($Id))"
+                $UriParameters = Get-DattoEDRUriParameter -BoundParameter $PSBoundParameters -Exclude 'Id', 'Data'
+                if ($PSBoundParameters.ContainsKey('Data')) { $HasData = $true; $RequestData = $Data }
+            }
+            default {
+                $ResourceUri = "/api/DeviceGroups"
+                $UriParameters = Get-DattoEDRUriParameter -BoundParameter $PSBoundParameters -Exclude 'Data'
+                if ($PSBoundParameters.ContainsKey('Data')) { $HasData = $true; $RequestData = $Data }
+            }
+        }
+
+        $InvokeParams = @{
+            Method      = 'PUT'
+            ResourceURI = $ResourceUri
+            UriFilter   = $UriParameters
+        }
+        if ($HasData) { $InvokeParams.Data = $RequestData }
+
+        Set-Variable -Name $ParameterName -Value $InvokeParams -Scope Global -Force -Confirm:$false -WhatIf:$false
+
+        if ($PSCmdlet.ShouldProcess($ResourceUri, "$FunctionName (PUT)")) {
+            return Invoke-DattoEDRRequest @InvokeParams
+        }
+
+    }
+
+    end {}
+
+}

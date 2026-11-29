@@ -1,0 +1,88 @@
+---
+document type: cmdlet
+external help file: Celerium.DattoEDR-Help.xml
+grand_parent: AlertAll
+HelpUri: https://celerium.github.io/Celerium.DattoEDR/site/AlertAll/Get-DattoEDRAlertsAllCount.html
+Locale: en-US
+Module Name: Celerium.DattoEDR
+parent: GET
+PlatyPS schema version: 2024-05-01
+title: Get-DattoEDRAlertsAllCount
+---
+
+# Get-DattoEDRAlertsAllCount
+
+## SYNOPSIS
+
+Count instances of the model matched by where from the data source
+
+## SYNTAX
+
+### __AllParameterSets
+
+```
+Get-DattoEDRAlertsAllCount [[-Where] <Object>]
+```
+
+## ALIASES
+
+This cmdlet has the following aliases,
+  - None
+
+## DESCRIPTION
+
+The Get-DattoEDRAlertsAllCount cmdlet invokes the GET method of the /api/alertsAll/count endpoint (Count instances of the model matched by where from the data source)
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+```powershell
+Get-DattoEDRAlertsAllCount
+```
+
+Returns the result of the /api/alertsAll/count endpoint
+
+## PARAMETERS
+
+### -Where
+
+Criteria to match model instances
+Accepts a hashtable, an object, or a JSON string
+
+```yaml
+Type: System.Object
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 0
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### CommonParameters
+
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable,
+-InformationAction, -InformationVariable, -OutBuffer, -OutVariable, -PipelineVariable,
+-ProgressAction, -Verbose, -WarningAction, and -WarningVariable. For more information, see
+[about_CommonParameters](https://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+## OUTPUTS
+
+## NOTES
+
+Endpoint : GET /api/alertsAll/count
+
+
+## RELATED LINKS
+
+- [](https://celerium.github.io/Celerium.DattoEDR/site/AlertAll/Get-DattoEDRAlertsAllCount.html)

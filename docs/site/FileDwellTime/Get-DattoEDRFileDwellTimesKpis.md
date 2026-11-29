@@ -1,0 +1,66 @@
+---
+document type: cmdlet
+external help file: Celerium.DattoEDR-Help.xml
+grand_parent: FileDwellTime
+HelpUri: https://celerium.github.io/Celerium.DattoEDR/site/FileDwellTime/Get-DattoEDRFileDwellTimesKpis.html
+Locale: en-US
+Module Name: Celerium.DattoEDR
+parent: GET
+PlatyPS schema version: 2024-05-01
+title: Get-DattoEDRFileDwellTimesKpis
+---
+
+# Get-DattoEDRFileDwellTimesKpis
+
+## SYNOPSIS
+
+Fetches Dwell Time KPIs
+
+## SYNTAX
+
+### __AllParameterSets
+
+```
+Get-DattoEDRFileDwellTimesKpis
+```
+
+## ALIASES
+
+This cmdlet has the following aliases,
+  - None
+
+## DESCRIPTION
+
+The Get-DattoEDRFileDwellTimesKpis cmdlet invokes the GET method of the /api/FileDwellTimes/kpis endpoint (Fetches Dwell Time KPIs)
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+```powershell
+Get-DattoEDRFileDwellTimesKpis
+```
+
+Returns the result of the /api/FileDwellTimes/kpis endpoint
+
+## PARAMETERS
+
+### CommonParameters
+
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable,
+-InformationAction, -InformationVariable, -OutBuffer, -OutVariable, -PipelineVariable,
+-ProgressAction, -Verbose, -WarningAction, and -WarningVariable. For more information, see
+[about_CommonParameters](https://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+## OUTPUTS
+
+## NOTES
+
+Endpoint : GET /api/FileDwellTimes/kpis
+
+
+## RELATED LINKS
+
+- [](https://celerium.github.io/Celerium.DattoEDR/site/FileDwellTime/Get-DattoEDRFileDwellTimesKpis.html)

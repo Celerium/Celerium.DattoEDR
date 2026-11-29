@@ -1,0 +1,95 @@
+---
+document type: cmdlet
+external help file: Celerium.DattoEDR-Help.xml
+grand_parent: UserActivity
+HelpUri: https://celerium.github.io/Celerium.DattoEDR/site/UserActivity/Get-DattoEDRUserActivitiesActivity.html
+Locale: en-US
+Module Name: Celerium.DattoEDR
+parent: GET
+PlatyPS schema version: 2024-05-01
+title: Get-DattoEDRUserActivitiesActivity
+---
+
+# Get-DattoEDRUserActivitiesActivity
+
+## SYNOPSIS
+
+gets user activity
+
+## SYNTAX
+
+### __AllParameterSets
+
+```
+Get-DattoEDRUserActivitiesActivity [[-Filter] <Object>]
+```
+
+## ALIASES
+
+This cmdlet has the following aliases,
+  - None
+
+## DESCRIPTION
+
+The Get-DattoEDRUserActivitiesActivity cmdlet invokes the GET method of the /api/UserActivities/activity endpoint (gets user activity)
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+```powershell
+Get-DattoEDRUserActivitiesActivity
+```
+
+Returns the result of the /api/UserActivities/activity endpoint
+
+### EXAMPLE 2
+
+```powershell
+Get-DattoEDRUserActivitiesActivity -Filter @{ limit = 10 }
+```
+
+Returns the first 10 items of the /api/UserActivities/activity endpoint
+
+## PARAMETERS
+
+### -Filter
+
+Defines the filter value
+
+```yaml
+Type: System.Object
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 0
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### CommonParameters
+
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable,
+-InformationAction, -InformationVariable, -OutBuffer, -OutVariable, -PipelineVariable,
+-ProgressAction, -Verbose, -WarningAction, and -WarningVariable. For more information, see
+[about_CommonParameters](https://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+## OUTPUTS
+
+## NOTES
+
+Endpoint : GET /api/UserActivities/activity
+
+
+## RELATED LINKS
+
+- [](https://celerium.github.io/Celerium.DattoEDR/site/UserActivity/Get-DattoEDRUserActivitiesActivity.html)
