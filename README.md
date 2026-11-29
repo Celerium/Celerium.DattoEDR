@@ -41,13 +41,9 @@
 
 ---
 
-## Thanks
-
-Big thanks to Kevin Tegelaar [DattoEDRAPI](https://github.com/KelvinTegelaar/DattoEDRAPI) for being the basis of what I used to create this module. I have learned a lot from his work and it has been a great help in understanding how to interact with APIs overall.
-
 ## About The Project
 
-The [Celerium.DattoEDR](https://www.powershellgallery.com/packages/Celerium.DattoEDR) PowerShell wrapper offers a way to read & (with strict safeguards) change data in the DattoEDR (Infocyte Pulse) REST API (v1). This module serves to abstract away the details of interacting with DattoEDR's API endpoints in such a way that is consistent with PowerShell nomenclature. This gives system administrators and PowerShell developers a convenient and familiar way of using DattoEDR's API to create documentation scripts, automation, and integrations.
+The [Celerium.DattoEDR](https://www.powershellgallery.com/packages/Celerium.DattoEDR) PowerShell wrapper offers a way to read & change data in the DattoEDR (Infocyte Pulse) REST API (v1). This module serves to abstract away the details of interacting with DattoEDR's API endpoints in such a way that is consistent with PowerShell nomenclature. This gives system administrators and PowerShell developers a convenient and familiar way of using DattoEDR's API to create documentation scripts, automation, and integrations.
 
 - :book: **Celerium.DattoEDR** project documentation can be found on [Github Pages](https://celerium.github.io/Celerium.DattoEDR/)
 - :book: DattoEDR's REST API is documented by the LoopBack API Explorer that is hosted on your own console at `https://<your-console>/explorer/`. See [Using LoopBack API Explorer](https://edr.datto.com/help/Content/09-navigating-admin-options/api-loopback-explorer.html)
@@ -156,8 +152,6 @@ $env:DATTOEDR_API_KEY  = 'your-api-token'
 Import-Module -Name Celerium.DattoEDR
 ```
 
-- :information_source: The older mixed case `DattoEDR_BASE_URI` & `DattoEDR_API_KEY` names (used by version 1.0.0) still work. They are only used when the uppercase variable is not set, which matters on Linux & macOS where environment variable names are case sensitive.
-
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Usage
@@ -220,15 +214,13 @@ The module is built from the files in this repository with the scripts in the [b
 |Invoke-HelpContent.ps1      |Regenerates the GitHub pages documentation in `docs`                                                         |
 |Publish-CeleriumModule.ps1  |Publishes the built module to the PowerShell Gallery                                                         |
 
-The scripts never delete files. Public functions that are no longer generated are moved to `build/Archive/<date>` (ignored by git).
-
-The built module (`build/Celerium.DattoEDR/<version>`) is self-contained: one `.psd1`, one `.psm1` with every function, & the newest OpenAPI spec (`DattoEDR-<version>.json`). The documentation is generated with [Microsoft.PowerShell.PlatyPS](https://www.powershellgallery.com/packages/Microsoft.PowerShell.PlatyPS) (the successor of the legacy platyPS module), so it can be built on Windows, Linux, & macOS.
+The built module (`build/Celerium.DattoEDR/<version>`) is self-contained: one `.psd1`, one `.psm1` with every function, & the newest OpenAPI spec (`DattoEDR-<version>.json`).
 
 ```posh
 ./build/Install-Prerequisites.ps1
-./build/Invoke-PesterTests.ps1 -Version 1.1.0 -BuildTarget notBuilt
-./build/Invoke-ModuleBuild.ps1 -Version 1.1.0
-./build/Invoke-PesterTests.ps1 -Version 1.1.0 -BuildTarget built
+./build/Invoke-PesterTests.ps1 -Version 1.0.0 -BuildTarget notBuilt
+./build/Invoke-ModuleBuild.ps1 -Version 1.0.0
+./build/Invoke-PesterTests.ps1 -Version 1.0.0 -BuildTarget built
 ./build/Invoke-HelpContent.ps1
 ```
 
@@ -239,16 +231,8 @@ To support a newer version of the API, run `./build/Compare-DattoEDRSpec.ps1` to
 ```posh
 $env:DATTOEDR_BASE_URI  = 'https://your-console.infocyte.com'
 $env:DATTOEDR_API_KEY   = 'your-api-token'
-./build/Invoke-PesterTests.ps1 -Version 1.1.0 -BuildTarget built -IncludeTag Live -ExcludeTag Online
+./build/Invoke-PesterTests.ps1 -Version 1.0.0 -BuildTarget built -IncludeTag Live -ExcludeTag Online
 ```
-
-### Upgrading from 1.0.0
-
-Version 1.1.0 has no breaking changes, every function, alias, & parameter of 1.0.0 still exists.
-
-- The recommended environment variable names are now `DATTOEDR_BASE_URI` & `DATTOEDR_API_KEY`. The 1.0.0 names `DattoEDR_BASE_URI` & `DattoEDR_API_KEY` keep working as a fallback.
-- The `<FunctionName>_Parameters` debug variable is now also set when a write function is called with `-WhatIf`.
-- The help of the generated functions no longer repeats the summary of an endpoint.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
