@@ -244,6 +244,32 @@ Describe "Testing the module settings functions with [ $PesterTestName ]" -Tag @
             Test-Path -Path $ExportPath | Should -BeTrue
         }
 
+        It "Does not remove the folder or call the variable removal functions with -WhatIf & -AndVariables" {
+            $WhatIfPath = Join-Path -Path $TestDrive -ChildPath 'WhatIfSettings'
+            New-Item -Path $WhatIfPath -ItemType Directory -Force > $null
+            Mock Remove-DattoEDRAPIKey -ModuleName $ModuleName { }
+            Mock Remove-DattoEDRBaseURI -ModuleName $ModuleName { }
+
+            Remove-DattoEDRModuleSettings -DattoEDRConfigPath $WhatIfPath -AndVariables -WhatIf *> $null
+
+            $WhatIfPath | Should -Exist
+            Should -Invoke Remove-DattoEDRAPIKey -ModuleName $ModuleName -Times 0 -Exactly
+            Should -Invoke Remove-DattoEDRBaseURI -ModuleName $ModuleName -Times 0 -Exactly
+        }
+
+        It "Removes the folder & calls the variable removal functions with -AndVariables" {
+            $RemovePath = Join-Path -Path $TestDrive -ChildPath 'RemoveSettings'
+            New-Item -Path $RemovePath -ItemType Directory -Force > $null
+            Mock Remove-DattoEDRAPIKey -ModuleName $ModuleName { }
+            Mock Remove-DattoEDRBaseURI -ModuleName $ModuleName { }
+
+            Remove-DattoEDRModuleSettings -DattoEDRConfigPath $RemovePath -AndVariables | Out-Null
+
+            $RemovePath | Should -Not -Exist
+            Should -Invoke Remove-DattoEDRAPIKey -ModuleName $ModuleName -Times 1 -Exactly
+            Should -Invoke Remove-DattoEDRBaseURI -ModuleName $ModuleName -Times 1 -Exactly
+        }
+
         It "Removes the configuration folder" {
             New-Item -Path $ExportPath -ItemType Directory -Force > $null
             Remove-DattoEDRModuleSettings -DattoEDRConfigPath $ExportPath | Out-Null

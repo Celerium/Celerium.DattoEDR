@@ -221,7 +221,7 @@ The module is built from the files in this repository with the scripts in the [b
 |Script                      |Description                                                                                                  |
 |----------------------------|-------------------------------------------------------------------------------------------------------------|
 |Install-Prerequisites.ps1   |Installs the latest ModuleBuilder, Pester, Microsoft.PowerShell.PlatyPS, & PSScriptAnalyzer                  |
-|New-PublicFunctions.ps1     |(PowerShell 7+) Regenerates every public function, the manifest entries, & `docs/endpoints.csv` from the spec|
+|New-Command.ps1     |(PowerShell 7+) Regenerates every public function, the manifest entries, & `docs/endpoints.csv` from the spec|
 |Get-DattoEDRSpec.ps1        |Downloads the online spec to `docs/DattoEDR-<version>.json`                                                  |
 |Compare-DattoEDRSpec.ps1    |Compares the newest local spec in `docs` with the online spec & optionally updates it                         |
 |Invoke-ModuleBuild.ps1      |Builds the module into `build/Celerium.DattoEDR/<version>`                                                   |
@@ -241,7 +241,7 @@ The built module (`build/Celerium.DattoEDR/<version>`) is self-contained: one `.
 ./build/Invoke-HelpContent.ps1
 ```
 
-To support a newer version of the API, run `./build/Compare-DattoEDRSpec.ps1` to see what changed in the online spec (`https://<your-console>/explorer/openapi.json`) compared with the newest spec in `docs`. Every DattoEDR tenant has its own console, so the spec scripts use the console of the `DATTOEDR_BASE_URI` environment variable (or the base uri of the current session, or `-Uri`); there is no default console. Run `./build/Get-DattoEDRSpec.ps1` to download the online spec as `docs/DattoEDR-<version>.json` (a different file with the same name is first copied to `build/Archive`), then run `./build/New-PublicFunctions.ps1`. The generator & the compare script always use the newest (highest version) `DattoEDR-<version>.json` file in `docs`.
+To support a newer version of the API, run `./build/Compare-DattoEDRSpec.ps1` to see what changed in the online spec (`https://<your-console>/explorer/openapi.json`) compared with the newest spec in `docs`. Every DattoEDR tenant has its own console, so the spec scripts use the console of the `DATTOEDR_BASE_URI` environment variable (or the base uri of the current session, or `-Uri`); there is no default console. Run `./build/Get-DattoEDRSpec.ps1` to download the online spec as `docs/DattoEDR-<version>.json` (a different file with the same name is first copied to `build/Archive`), then run `./build/New-Command.ps1`. The generator & the compare script always use the newest (highest version) `DattoEDR-<version>.json` file in `docs`.
 
 **Live tests** make real, read-only GET requests. They are excluded unless the following environment variables are set and the `Live` tag is included:
 

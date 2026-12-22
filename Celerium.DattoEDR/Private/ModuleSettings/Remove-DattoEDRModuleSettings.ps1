@@ -60,14 +60,20 @@ function Remove-DattoEDRModuleSettings {
 
         if(Test-Path $DattoEDRConfigPath)  {
 
-            Remove-Item -Path $DattoEDRConfigPath -Recurse -Force -WhatIf:$WhatIfPreference
+            if ($PSCmdlet.ShouldProcess($DattoEDRConfigPath, 'Remove the Celerium.DattoEDR configuration folder')) {
 
-            If ($AndVariables) {
-                Remove-DattoEDRAPIKey
-                Remove-DattoEDRBaseURI
-            }
+                try {
+                    Remove-Item -Path $DattoEDRConfigPath -Recurse -Force -ErrorAction Stop
+                }
+                catch {
+                    Write-Error "The Celerium.DattoEDR configuration folder could not be removed from [ $DattoEDRConfigPath ]: $($_.Exception.Message)"
+                    return
+                }
 
-            if ($WhatIfPreference -eq $false) {
+                if ($AndVariables) {
+                    Remove-DattoEDRAPIKey
+                    Remove-DattoEDRBaseURI
+                }
 
                 if (!(Test-Path $DattoEDRConfigPath)) {
                     Write-Output "The Celerium.DattoEDR configuration folder has been removed successfully from [ $DattoEDRConfigPath ]"
