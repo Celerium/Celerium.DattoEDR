@@ -21,7 +21,7 @@ Issues a signed JWT for the Ada chatbot sensitiveMetaFields
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAdaToken
+Get-DattoEDRAdaToken [<CommonParameters>]
 ```
 
 ## ALIASES

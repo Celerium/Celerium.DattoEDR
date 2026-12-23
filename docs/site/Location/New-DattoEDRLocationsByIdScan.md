@@ -22,6 +22,7 @@ Scans devices in a target
 
 ```
 New-DattoEDRLocationsByIdScan [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

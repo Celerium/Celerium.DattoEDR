@@ -21,7 +21,7 @@ Calls the GET method of the /api/Settings/getDeviceDisabledSetting endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsDeviceDisabledSetting
+Get-DattoEDRSettingsDeviceDisabledSetting [<CommonParameters>]
 ```
 
 ## ALIASES

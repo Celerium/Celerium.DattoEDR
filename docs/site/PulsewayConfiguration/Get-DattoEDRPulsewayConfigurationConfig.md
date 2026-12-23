@@ -21,7 +21,7 @@ Fetches PULSEWAY configuration
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPulsewayConfigurationConfig
+Get-DattoEDRPulsewayConfigurationConfig [<CommonParameters>]
 ```
 
 ## ALIASES

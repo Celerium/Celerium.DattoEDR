@@ -22,6 +22,7 @@ days after inactive devices will be removed
 
 ```
 New-DattoEDRSettingsUpdateRemoveInactiveAgents [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

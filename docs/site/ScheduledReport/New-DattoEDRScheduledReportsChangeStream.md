@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-New-DattoEDRScheduledReportsChangeStream [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRScheduledReportsChangeStream [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

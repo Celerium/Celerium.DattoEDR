@@ -21,7 +21,7 @@ Issues a token for this user to extend their session
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUsersRefreshAccessToken [-Id] <string> [-WhatIf] [-Confirm]
+Get-DattoEDRUsersRefreshAccessToken [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

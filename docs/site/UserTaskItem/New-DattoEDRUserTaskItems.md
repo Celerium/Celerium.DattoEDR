@@ -21,7 +21,7 @@ Create a new instance of the model and persist it into the data source
 ### __AllParameterSets
 
 ```
-New-DattoEDRUserTaskItems [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRUserTaskItems [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

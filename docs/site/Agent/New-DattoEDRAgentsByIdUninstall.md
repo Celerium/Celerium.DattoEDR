@@ -21,7 +21,7 @@ Uninstall a agent
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsByIdUninstall [-Id] <string> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsByIdUninstall [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

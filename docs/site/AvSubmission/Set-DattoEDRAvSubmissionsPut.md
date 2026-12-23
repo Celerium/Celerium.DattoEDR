@@ -21,13 +21,13 @@ Replace an existing model instance or insert a new one into the data source / Re
 ### List (Default)
 
 ```
-Set-DattoEDRAvSubmissionsPut -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRAvSubmissionsPut -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Set-DattoEDRAvSubmissionsPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRAvSubmissionsPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

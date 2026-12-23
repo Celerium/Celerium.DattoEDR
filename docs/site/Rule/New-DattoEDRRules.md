@@ -21,7 +21,7 @@ Calls the POST method of the /api/Rules endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRRules [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRRules [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

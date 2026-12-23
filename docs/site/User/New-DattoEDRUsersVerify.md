@@ -21,7 +21,7 @@ Trigger user's identity verification with configured verifyOptions
 ### __AllParameterSets
 
 ```
-New-DattoEDRUsersVerify [-Id] <string> [-WhatIf] [-Confirm]
+New-DattoEDRUsersVerify [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

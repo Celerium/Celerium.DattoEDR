@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRScheduledNotifications [-Filter <Object>] [-AllResults]
+Get-DattoEDRScheduledNotifications [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRScheduledNotifications [-Id] <string> [-Filter <Object>]
+Get-DattoEDRScheduledNotifications [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Requests retrieval of the file from a recently scanned agent
 ### __AllParameterSets
 
 ```
-New-DattoEDRFileRepLocalsRetrieve [-Id] <string> [-WhatIf] [-Confirm]
+New-DattoEDRFileRepLocalsRetrieve [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

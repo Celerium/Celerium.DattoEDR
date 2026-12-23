@@ -21,7 +21,7 @@ retrieves K1 SSO enforcement setting
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsEnforceK1Sso
+Get-DattoEDRSettingsEnforceK1Sso [<CommonParameters>]
 ```
 
 ## ALIASES

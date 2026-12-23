@@ -21,7 +21,7 @@ Marks an agent job as completed
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsCompleteJob [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsCompleteJob [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ get agent status tracking info
 ### __AllParameterSets
 
 ```
-Get-DattoEDRDashboardDataAgentStatusHourlyTrackingInfo
+Get-DattoEDRDashboardDataAgentStatusHourlyTrackingInfo [<CommonParameters>]
 ```
 
 ## ALIASES

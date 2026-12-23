@@ -22,7 +22,7 @@ enables a policy for a location
 
 ```
 New-DattoEDRPoliciesEnableForOrganizationByOrganizationId [-OrganizationId] <string> -Data <Object>
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

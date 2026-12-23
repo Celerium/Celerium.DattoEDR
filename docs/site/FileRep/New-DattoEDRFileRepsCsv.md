@@ -21,7 +21,7 @@ Downloads CSV data for the specified filter
 ### __AllParameterSets
 
 ```
-New-DattoEDRFileRepsCsv [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRFileRepsCsv [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

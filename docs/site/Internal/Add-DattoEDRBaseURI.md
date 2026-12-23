@@ -21,7 +21,7 @@ Sets the base URI for the DattoEDR API connection
 ### CustomUri (Default)
 
 ```
-Add-DattoEDRBaseURI [-BaseURI] <string>
+Add-DattoEDRBaseURI [-BaseURI] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

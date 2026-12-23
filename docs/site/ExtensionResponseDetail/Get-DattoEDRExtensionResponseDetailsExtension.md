@@ -21,7 +21,7 @@ Fetches belongsTo relation extension
 ### __AllParameterSets
 
 ```
-Get-DattoEDRExtensionResponseDetailsExtension [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRExtensionResponseDetailsExtension [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

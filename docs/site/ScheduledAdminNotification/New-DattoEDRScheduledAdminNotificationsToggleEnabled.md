@@ -22,6 +22,7 @@ Calls the POST method of the /api/ScheduledAdminNotifications/toggleEnabled endp
 
 ```
 New-DattoEDRScheduledAdminNotificationsToggleEnabled [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

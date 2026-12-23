@@ -21,7 +21,7 @@ Fetches active tasks for all users
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUserTasksActive
+Get-DattoEDRUserTasksActive [<CommonParameters>]
 ```
 
 ## ALIASES

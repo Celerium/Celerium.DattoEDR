@@ -21,7 +21,7 @@ schedules a scan for the location
 ### __AllParameterSets
 
 ```
-New-DattoEDRSearchResultsExportReport [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRSearchResultsExportReport [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

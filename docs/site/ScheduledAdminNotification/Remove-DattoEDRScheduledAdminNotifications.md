@@ -21,13 +21,13 @@ Delete all matching records / Delete a model instance by {{id}} from the data so
 ### List (Default)
 
 ```
-Remove-DattoEDRScheduledAdminNotifications -Data <Object> [-WhatIf] [-Confirm]
+Remove-DattoEDRScheduledAdminNotifications -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Remove-DattoEDRScheduledAdminNotifications [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRScheduledAdminNotifications [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

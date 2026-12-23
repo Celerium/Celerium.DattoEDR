@@ -21,7 +21,7 @@ Counts agents of Target
 ### __AllParameterSets
 
 ```
-Get-DattoEDRTargetsAgentsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRTargetsAgentsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Archives user notifications
 ### __AllParameterSets
 
 ```
-New-DattoEDRSystemNotificationsArchive [[-Where] <Object>] [-WhatIf] [-Confirm]
+New-DattoEDRSystemNotificationsArchive [[-Where] <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

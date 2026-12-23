@@ -21,7 +21,7 @@ Save override for a rule (severity and/or action)
 ### __AllParameterSets
 
 ```
-New-DattoEDRRuleOverrides [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRRuleOverrides [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

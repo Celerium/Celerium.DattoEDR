@@ -21,13 +21,14 @@ Patch an existing model instance or insert a new one into the data source / Patc
 ### List (Default)
 
 ```
-Set-DattoEDRScheduledNotificationsPatch -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRScheduledNotificationsPatch -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Set-DattoEDRScheduledNotificationsPatch [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

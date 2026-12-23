@@ -21,7 +21,7 @@ Fetches hasOne relation agent
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAlertsAllAgent [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRAlertsAllAgent [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

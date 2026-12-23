@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-Get-DattoEDRExtensionResponseQueuesChangeStream [[-Options] <Object>]
+Get-DattoEDRExtensionResponseQueuesChangeStream [[-Options] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

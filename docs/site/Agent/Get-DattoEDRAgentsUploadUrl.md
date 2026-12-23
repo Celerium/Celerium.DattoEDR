@@ -21,7 +21,7 @@ Returns upload urls in an array
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsUploadUrl
+Get-DattoEDRAgentsUploadUrl [<CommonParameters>]
 ```
 
 ## ALIASES

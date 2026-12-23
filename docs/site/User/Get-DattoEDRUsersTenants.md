@@ -21,7 +21,7 @@ Fetch tenants
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUsersTenants [-Id] <string>
+Get-DattoEDRUsersTenants [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-Get-DattoEDRWebhooksChangeStream [[-Options] <Object>]
+Get-DattoEDRWebhooksChangeStream [[-Options] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

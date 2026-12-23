@@ -22,6 +22,7 @@ Update a related item by id for comments
 
 ```
 Set-DattoEDRAlertsAllCommentsById [-Id] <string> [-Fk] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

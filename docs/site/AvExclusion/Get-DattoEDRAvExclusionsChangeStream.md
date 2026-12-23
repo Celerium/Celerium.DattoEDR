@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAvExclusionsChangeStream [[-Options] <Object>]
+Get-DattoEDRAvExclusionsChangeStream [[-Options] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

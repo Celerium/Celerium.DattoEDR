@@ -22,12 +22,13 @@ Queries scheduledScanJob of PolicyDetail / Find a related item by id for schedul
 
 ```
 Get-DattoEDRPolicyDetailsScheduledScanJob [-Id] <string> [-Filter <Object>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRPolicyDetailsScheduledScanJob [-Id] <string> [-Fk] <string>
+Get-DattoEDRPolicyDetailsScheduledScanJob [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

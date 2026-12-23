@@ -21,7 +21,7 @@ Count instances of the model matched by where from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUserActivitiesCount [[-Where] <Object>]
+Get-DattoEDRUserActivitiesCount [[-Where] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

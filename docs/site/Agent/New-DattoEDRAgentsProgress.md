@@ -21,7 +21,7 @@ Survey deployment progress heartbeats using authenticator
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsProgress [-WhatIf] [-Confirm]
+New-DattoEDRAgentsProgress [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

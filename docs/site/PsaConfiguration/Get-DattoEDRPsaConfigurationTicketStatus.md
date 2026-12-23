@@ -21,7 +21,7 @@ Calls the GET method of the /api/PsaConfiguration/ticketStatus endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationTicketStatus
+Get-DattoEDRPsaConfigurationTicketStatus [<CommonParameters>]
 ```
 
 ## ALIASES

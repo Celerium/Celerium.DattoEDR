@@ -21,7 +21,7 @@ Downloads CSV data for the specified filter
 ### __AllParameterSets
 
 ```
-New-DattoEDRRollbackFromAlertTrackingsCsv [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRRollbackFromAlertTrackingsCsv [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

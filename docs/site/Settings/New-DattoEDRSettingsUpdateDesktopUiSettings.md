@@ -22,6 +22,7 @@ enables or disables and sets desktop ui settings
 
 ```
 New-DattoEDRSettingsUpdateDesktopUiSettings [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

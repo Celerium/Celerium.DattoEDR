@@ -22,12 +22,13 @@ Queries response of AlertDetail / Find a related item by id for response
 
 ```
 Get-DattoEDRAlertDetailsResponse [-Id] <string> [-Filter <Object>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRAlertDetailsResponse [-Id] <string> [-Fk] <string>
+Get-DattoEDRAlertDetailsResponse [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

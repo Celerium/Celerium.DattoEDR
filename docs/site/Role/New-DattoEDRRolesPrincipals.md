@@ -21,7 +21,7 @@ Creates a new instance in principals of this model
 ### __AllParameterSets
 
 ```
-New-DattoEDRRolesPrincipals [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+New-DattoEDRRolesPrincipals [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

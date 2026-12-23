@@ -21,7 +21,7 @@ Returns server-computed rollback UI state for a ransomware alert
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAlertsRollbackUi [-Id] <string>
+Get-DattoEDRAlertsRollbackUi [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,13 +21,13 @@ Delete all matching records / Delete a model instance by {{id}} from the data so
 ### List (Default)
 
 ```
-Remove-DattoEDROrganizationDetails -Data <Object> [-WhatIf] [-Confirm]
+Remove-DattoEDROrganizationDetails -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Remove-DattoEDROrganizationDetails [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDROrganizationDetails [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

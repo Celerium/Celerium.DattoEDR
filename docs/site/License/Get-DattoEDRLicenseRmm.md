@@ -21,7 +21,7 @@ Retrieves RMM metadata
 ### __AllParameterSets
 
 ```
-Get-DattoEDRLicenseRmm
+Get-DattoEDRLicenseRmm [<CommonParameters>]
 ```
 
 ## ALIASES

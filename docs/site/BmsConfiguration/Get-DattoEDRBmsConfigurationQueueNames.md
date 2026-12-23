@@ -21,7 +21,7 @@ Calls the GET method of the /api/BmsConfiguration/queueNames endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBmsConfigurationQueueNames
+Get-DattoEDRBmsConfigurationQueueNames [<CommonParameters>]
 ```
 
 ## ALIASES

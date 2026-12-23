@@ -22,6 +22,7 @@ Sets flag for model
 
 ```
 New-DattoEDRFileRepLocalsFlag [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

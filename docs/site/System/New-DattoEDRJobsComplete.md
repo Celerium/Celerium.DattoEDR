@@ -22,6 +22,7 @@ Marks a job as completed
 
 ```
 New-DattoEDRJobsComplete [-Name] <string> [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,13 +21,14 @@ Replace an existing model instance or insert a new one into the data source / Re
 ### List (Default)
 
 ```
-Set-DattoEDRQuarantinedFilesPut -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRQuarantinedFilesPut -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Set-DattoEDRQuarantinedFilesPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Creates a new instance in agentpolicyassignments of this model
 
 ```
 New-DattoEDRAlertsAllAgentpolicyassignments [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

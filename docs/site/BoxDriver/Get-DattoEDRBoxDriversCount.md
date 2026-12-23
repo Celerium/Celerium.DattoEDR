@@ -21,7 +21,7 @@ Count instances of the model matched by where from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBoxDriversCount [[-Where] <Object>]
+Get-DattoEDRBoxDriversCount [[-Where] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

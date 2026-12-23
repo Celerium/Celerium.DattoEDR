@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRRuleOverrides [-Filter <Object>] [-AllResults]
+Get-DattoEDRRuleOverrides [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRRuleOverrides [-Id] <string> [-Filter <Object>]
+Get-DattoEDRRuleOverrides [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

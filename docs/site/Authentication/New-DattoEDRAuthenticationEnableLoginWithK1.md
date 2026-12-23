@@ -21,7 +21,7 @@ enables login with itc
 ### __AllParameterSets
 
 ```
-New-DattoEDRAuthenticationEnableLoginWithK1 [-WhatIf] [-Confirm]
+New-DattoEDRAuthenticationEnableLoginWithK1 [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Deletes all userPermissions of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRUsersUserPermissions [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRUsersUserPermissions [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

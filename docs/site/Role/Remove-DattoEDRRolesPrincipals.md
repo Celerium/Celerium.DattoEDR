@@ -21,7 +21,7 @@ Deletes all principals of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRRolesPrincipals [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRRolesPrincipals [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

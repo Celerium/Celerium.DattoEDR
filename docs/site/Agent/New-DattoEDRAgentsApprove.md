@@ -21,7 +21,7 @@ Approve an agent registration request
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsApprove [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsApprove [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

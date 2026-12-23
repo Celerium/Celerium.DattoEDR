@@ -21,7 +21,7 @@ Fetches belongsTo relation location
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentDetailsLocation [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRAgentDetailsLocation [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

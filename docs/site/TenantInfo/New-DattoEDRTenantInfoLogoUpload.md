@@ -21,7 +21,7 @@ Uploads logo
 ### __AllParameterSets
 
 ```
-New-DattoEDRTenantInfoLogoUpload [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRTenantInfoLogoUpload [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Calls the POST method of the /api/BmsConfiguration/mappings/severities endpoint
 
 ```
 New-DattoEDRBmsConfigurationMappingsSeverities [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

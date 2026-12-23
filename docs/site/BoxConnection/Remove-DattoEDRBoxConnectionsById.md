@@ -21,7 +21,7 @@ Delete a model instance by {{id}} from the data source
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRBoxConnectionsById [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRBoxConnectionsById [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

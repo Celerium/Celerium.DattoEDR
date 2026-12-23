@@ -21,7 +21,7 @@ Platform enum values: rmm, vsa
 ### __AllParameterSets
 
 ```
-Get-DattoEDROrganizationsSyncByPlatform [-Platform] <string>
+Get-DattoEDROrganizationsSyncByPlatform [-Platform] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

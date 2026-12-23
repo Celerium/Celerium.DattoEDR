@@ -21,7 +21,7 @@ Deletes all accessTokens of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRUsersAccessTokens [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRUsersAccessTokens [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

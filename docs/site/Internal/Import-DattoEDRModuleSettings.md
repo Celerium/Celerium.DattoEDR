@@ -22,6 +22,7 @@ Imports the DattoEDR BaseURI, API, & JSON configuration information to the curre
 
 ```
 Import-DattoEDRModuleSettings [[-DattoEDRConfigPath] <string>] [[-DattoEDRConfigFile] <string>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

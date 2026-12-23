@@ -22,6 +22,7 @@ Downloads CSV data for the specified filter
 
 ```
 New-DattoEDRSuppressionRulePublishHistoryCsv [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

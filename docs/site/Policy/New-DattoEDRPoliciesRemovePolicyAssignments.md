@@ -22,6 +22,7 @@ removes policies from a location
 
 ```
 New-DattoEDRPoliciesRemovePolicyAssignments [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

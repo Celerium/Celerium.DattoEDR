@@ -21,7 +21,7 @@ Delete a model instance by {{id}} from the data source
 ### __AllParameterSets
 
 ```
-Remove-DattoEDREdrAiAssistsById [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDREdrAiAssistsById [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

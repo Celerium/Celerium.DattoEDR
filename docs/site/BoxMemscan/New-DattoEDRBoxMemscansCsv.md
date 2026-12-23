@@ -21,7 +21,7 @@ Downloads CSV data for the specified filter
 ### __AllParameterSets
 
 ```
-New-DattoEDRBoxMemscansCsv [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRBoxMemscansCsv [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

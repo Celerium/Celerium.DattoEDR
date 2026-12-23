@@ -21,7 +21,7 @@ Fetches belongsTo relation target
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBoxesTarget [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRBoxesTarget [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

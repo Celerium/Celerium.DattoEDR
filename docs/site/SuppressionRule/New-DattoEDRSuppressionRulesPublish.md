@@ -21,7 +21,7 @@ Publishes active suppression rules to S3
 ### __AllParameterSets
 
 ```
-New-DattoEDRSuppressionRulesPublish [-WhatIf] [-Confirm]
+New-DattoEDRSuppressionRulesPublish [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Delete override for a rule (admin only)
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRRuleOverridesById [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRRuleOverridesById [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

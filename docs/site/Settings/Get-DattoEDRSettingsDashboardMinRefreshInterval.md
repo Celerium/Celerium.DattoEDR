@@ -21,7 +21,7 @@ returns dashboardMinRefreshInterval
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsDashboardMinRefreshInterval
+Get-DattoEDRSettingsDashboardMinRefreshInterval [<CommonParameters>]
 ```
 
 ## ALIASES

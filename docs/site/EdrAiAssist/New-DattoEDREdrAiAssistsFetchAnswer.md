@@ -22,6 +22,7 @@ Fetch answer for a specific prompt based on alert data
 
 ```
 New-DattoEDREdrAiAssistsFetchAnswer [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

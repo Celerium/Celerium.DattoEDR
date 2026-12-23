@@ -21,7 +21,7 @@ Set server URL and alert options for VSA integration
 ### __AllParameterSets
 
 ```
-New-DattoEDRVsaConfigurationConnect [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRVsaConfigurationConnect [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

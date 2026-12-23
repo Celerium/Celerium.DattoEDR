@@ -21,13 +21,13 @@ Queries comments of BoxHost / Find a related item by id for comments
 ### List (Default)
 
 ```
-Get-DattoEDRBoxHostsComments [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRBoxHostsComments [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRBoxHostsComments [-Id] <string> [-Fk] <string>
+Get-DattoEDRBoxHostsComments [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

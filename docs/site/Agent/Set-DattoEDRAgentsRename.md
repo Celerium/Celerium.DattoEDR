@@ -21,7 +21,7 @@ Update agent name
 ### __AllParameterSets
 
 ```
-Set-DattoEDRAgentsRename [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRAgentsRename [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

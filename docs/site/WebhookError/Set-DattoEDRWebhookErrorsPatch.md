@@ -21,13 +21,14 @@ Patch an existing model instance or insert a new one into the data source / Patc
 ### List (Default)
 
 ```
-Set-DattoEDRWebhookErrorsPatch -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRWebhookErrorsPatch -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Set-DattoEDRWebhookErrorsPatch [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

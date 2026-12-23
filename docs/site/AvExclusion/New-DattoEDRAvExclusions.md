@@ -21,7 +21,7 @@ Create a new instance of the model and persist it into the data source
 ### __AllParameterSets
 
 ```
-New-DattoEDRAvExclusions [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAvExclusions [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

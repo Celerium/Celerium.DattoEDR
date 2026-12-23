@@ -22,6 +22,7 @@ Fetches belongsTo relation agent
 
 ```
 Get-DattoEDRLicenseAllocationTrackingHistoryAgent [-Id] <string> [-Refresh <bool>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

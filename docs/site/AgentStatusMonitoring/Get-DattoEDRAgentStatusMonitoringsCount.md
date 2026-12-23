@@ -21,7 +21,7 @@ Count instances of the model matched by where from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentStatusMonitoringsCount [[-Where] <Object>]
+Get-DattoEDRAgentStatusMonitoringsCount [[-Where] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

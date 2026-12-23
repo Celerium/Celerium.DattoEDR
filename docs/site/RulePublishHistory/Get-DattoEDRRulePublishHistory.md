@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRRulePublishHistory [-Filter <Object>] [-AllResults]
+Get-DattoEDRRulePublishHistory [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRRulePublishHistory [-Id] <string> [-Filter <Object>]
+Get-DattoEDRRulePublishHistory [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

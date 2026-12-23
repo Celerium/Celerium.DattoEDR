@@ -21,7 +21,7 @@ Calls the GET method of the /api/PsaConfiguration/notePublishTypes endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationNotePublishTypes
+Get-DattoEDRPsaConfigurationNotePublishTypes [<CommonParameters>]
 ```
 
 ## ALIASES

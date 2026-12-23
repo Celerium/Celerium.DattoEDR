@@ -22,6 +22,7 @@ removes a policy from multiple organizations
 
 ```
 New-DattoEDRPoliciesRemoveFromOrganizations [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

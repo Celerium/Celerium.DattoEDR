@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRSettings [-Filter <Object>] [-AllResults]
+Get-DattoEDRSettings [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRSettings [-Id] <string> [-Filter <Object>]
+Get-DattoEDRSettings [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

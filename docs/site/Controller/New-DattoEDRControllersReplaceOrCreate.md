@@ -21,7 +21,7 @@ Replace an existing model instance or insert a new one into the data source
 ### __AllParameterSets
 
 ```
-New-DattoEDRControllersReplaceOrCreate [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRControllersReplaceOrCreate [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

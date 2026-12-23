@@ -22,6 +22,7 @@ Creates a new instance in results of this model
 
 ```
 New-DattoEDRExtensionVersionsResults [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

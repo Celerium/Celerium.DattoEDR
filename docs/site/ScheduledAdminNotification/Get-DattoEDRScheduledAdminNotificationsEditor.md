@@ -21,7 +21,7 @@ Fetches belongsTo relation editor
 ### __AllParameterSets
 
 ```
-Get-DattoEDRScheduledAdminNotificationsEditor [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRScheduledAdminNotificationsEditor [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

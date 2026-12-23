@@ -21,7 +21,7 @@ Calls the GET method of the /api/PsaConfiguration/mappings/alerts endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationMappingsAlerts
+Get-DattoEDRPsaConfigurationMappingsAlerts [<CommonParameters>]
 ```
 
 ## ALIASES

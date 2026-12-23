@@ -22,6 +22,7 @@ Exports the DattoEDR BaseURI, API, & JSON configuration information to file
 
 ```
 Export-DattoEDRModuleSettings [[-DattoEDRConfigPath] <string>] [[-DattoEDRConfigFile] <string>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

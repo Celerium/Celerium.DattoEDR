@@ -22,6 +22,7 @@ Update an existing model instance or insert a new one into the data source based
 
 ```
 New-DattoEDRAgentDetailsUpsertWithWhere [-Data] <Object> [[-Where] <Object>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

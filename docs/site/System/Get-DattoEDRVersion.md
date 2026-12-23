@@ -21,7 +21,7 @@ Calls the GET method of the /api/version endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRVersion
+Get-DattoEDRVersion [<CommonParameters>]
 ```
 
 ## ALIASES

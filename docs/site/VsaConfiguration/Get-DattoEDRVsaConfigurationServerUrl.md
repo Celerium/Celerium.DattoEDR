@@ -21,7 +21,7 @@ Fetches VSA server domain
 ### __AllParameterSets
 
 ```
-Get-DattoEDRVsaConfigurationServerUrl
+Get-DattoEDRVsaConfigurationServerUrl [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,13 +21,13 @@ Replace an existing model instance or insert a new one into the data source / Re
 ### List (Default)
 
 ```
-Set-DattoEDRDeviceGroupsPut -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRDeviceGroupsPut -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Set-DattoEDRDeviceGroupsPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRDeviceGroupsPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

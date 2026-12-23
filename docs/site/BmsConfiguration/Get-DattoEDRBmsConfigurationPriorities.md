@@ -21,7 +21,7 @@ Returns list of BMS priorities
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBmsConfigurationPriorities
+Get-DattoEDRBmsConfigurationPriorities [<CommonParameters>]
 ```
 
 ## ALIASES

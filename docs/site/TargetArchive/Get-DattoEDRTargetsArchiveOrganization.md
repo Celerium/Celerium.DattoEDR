@@ -21,7 +21,7 @@ Fetches belongsTo relation organization
 ### __AllParameterSets
 
 ```
-Get-DattoEDRTargetsArchiveOrganization [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRTargetsArchiveOrganization [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

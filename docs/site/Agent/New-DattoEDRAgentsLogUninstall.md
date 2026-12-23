@@ -21,7 +21,7 @@ Log an uninstall notificaton from the agents
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsLogUninstall [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsLogUninstall [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

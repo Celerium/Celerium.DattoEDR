@@ -21,7 +21,7 @@ Submit a new registration request
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsRegister [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsRegister [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

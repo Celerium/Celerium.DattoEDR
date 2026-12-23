@@ -21,7 +21,7 @@ Deletes all comments of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRBoxHostsComments [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRBoxHostsComments [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

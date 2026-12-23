@@ -21,7 +21,7 @@ Patch an existing model instance or insert a new one into the data source
 ### __AllParameterSets
 
 ```
-Set-DattoEDRResponseOverridePatch [-Data] <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRResponseOverridePatch [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

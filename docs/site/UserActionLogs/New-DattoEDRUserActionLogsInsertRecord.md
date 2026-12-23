@@ -21,7 +21,7 @@ insert record by action name and user id
 ### __AllParameterSets
 
 ```
-New-DattoEDRUserActionLogsInsertRecord [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRUserActionLogsInsertRecord [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

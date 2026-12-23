@@ -21,7 +21,7 @@ Invalidates access token
 ### __AllParameterSets
 
 ```
-New-DattoEDRUsersByIdLogout [-Id] <string> [-WhatIf] [-Confirm]
+New-DattoEDRUsersByIdLogout [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ enables or disables and sets desktop ui settings to organization
 ### __AllParameterSets
 
 ```
-New-DattoEDROrganizationsUpdateDesktopUi [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDROrganizationsUpdateDesktopUi [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

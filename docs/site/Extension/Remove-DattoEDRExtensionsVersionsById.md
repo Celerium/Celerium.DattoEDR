@@ -22,6 +22,7 @@ Delete a related item by id for versions
 
 ```
 Remove-DattoEDRExtensionsVersionsById [-Id] <string> [-Fk] <string> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

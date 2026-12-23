@@ -22,6 +22,7 @@ Creates a new instance in userActivity of this model
 
 ```
 New-DattoEDRUsersUserActivity [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

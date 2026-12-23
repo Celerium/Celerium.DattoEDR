@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRLicenseAllocationTrackingHistory [-Filter <Object>] [-AllResults]
+Get-DattoEDRLicenseAllocationTrackingHistory [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRLicenseAllocationTrackingHistory [-Id] <string> [-Filter <Object>]
+Get-DattoEDRLicenseAllocationTrackingHistory [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

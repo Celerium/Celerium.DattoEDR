@@ -21,7 +21,7 @@ Calls the GET method of the /api/PsaConfiguration/mappings/severities endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationMappingsSeverities
+Get-DattoEDRPsaConfigurationMappingsSeverities [<CommonParameters>]
 ```
 
 ## ALIASES

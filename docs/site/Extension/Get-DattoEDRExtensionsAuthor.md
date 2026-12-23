@@ -21,7 +21,7 @@ Fetches belongsTo relation author
 ### __AllParameterSets
 
 ```
-Get-DattoEDRExtensionsAuthor [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRExtensionsAuthor [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Signals an AV submission has been completed
 ### __AllParameterSets
 
 ```
-New-DattoEDRAvSubmissionsUploadCompleted [-WhatIf] [-Confirm]
+New-DattoEDRAvSubmissionsUploadCompleted [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

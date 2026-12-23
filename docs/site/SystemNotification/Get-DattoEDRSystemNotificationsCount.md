@@ -21,7 +21,7 @@ Count instances of the model matched by where from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSystemNotificationsCount [[-Where] <Object>]
+Get-DattoEDRSystemNotificationsCount [[-Where] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

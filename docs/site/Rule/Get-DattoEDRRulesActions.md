@@ -21,13 +21,13 @@ Queries actions of Rule / Find a related item by id for actions
 ### List (Default)
 
 ```
-Get-DattoEDRRulesActions [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRRulesActions [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRRulesActions [-Id] <string> [-Fk] <string>
+Get-DattoEDRRulesActions [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Unarchives user notifications
 
 ```
 New-DattoEDRSystemNotificationsUnarchive [[-Where] <Object>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

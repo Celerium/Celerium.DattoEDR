@@ -21,13 +21,13 @@ Queries comments of BoxAccount / Find a related item by id for comments
 ### List (Default)
 
 ```
-Get-DattoEDRBoxAccountsComments [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRBoxAccountsComments [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRBoxAccountsComments [-Id] <string> [-Fk] <string>
+Get-DattoEDRBoxAccountsComments [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

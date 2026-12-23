@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-Get-DattoEDRTargetsChangeStream [[-Options] <Object>]
+Get-DattoEDRTargetsChangeStream [[-Options] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

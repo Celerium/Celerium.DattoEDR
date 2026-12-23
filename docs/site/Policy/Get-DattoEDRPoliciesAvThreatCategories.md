@@ -21,7 +21,7 @@ Calls the GET method of the /api/Policies/getAvThreatCategories endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPoliciesAvThreatCategories
+Get-DattoEDRPoliciesAvThreatCategories [<CommonParameters>]
 ```
 
 ## ALIASES

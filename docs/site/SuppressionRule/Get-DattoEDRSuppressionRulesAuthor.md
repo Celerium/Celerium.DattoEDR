@@ -21,7 +21,7 @@ Fetches belongsTo relation author
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSuppressionRulesAuthor [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRSuppressionRulesAuthor [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

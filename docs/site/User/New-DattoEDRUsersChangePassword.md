@@ -21,7 +21,7 @@ Change a user's password
 ### __AllParameterSets
 
 ```
-New-DattoEDRUsersChangePassword [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRUsersChangePassword [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

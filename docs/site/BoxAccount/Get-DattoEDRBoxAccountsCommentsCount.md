@@ -21,7 +21,7 @@ Counts comments of BoxAccount
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBoxAccountsCommentsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRBoxAccountsCommentsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

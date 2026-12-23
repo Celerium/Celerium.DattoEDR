@@ -21,7 +21,7 @@ Counts versions of SuppressionRule
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSuppressionRulesVersionsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRSuppressionRulesVersionsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

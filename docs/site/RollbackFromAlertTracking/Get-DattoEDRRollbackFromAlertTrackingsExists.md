@@ -21,7 +21,7 @@ Check whether a model instance exists in the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRRollbackFromAlertTrackingsExists [-Id] <string>
+Get-DattoEDRRollbackFromAlertTrackingsExists [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

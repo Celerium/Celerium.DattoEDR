@@ -22,12 +22,13 @@ Queries agentpolicyassignments of AlertAll / Find a related item by id for agent
 
 ```
 Get-DattoEDRAlertsAllAgentpolicyassignments [-Id] <string> [-Filter <Object>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRAlertsAllAgentpolicyassignments [-Id] <string> [-Fk] <string>
+Get-DattoEDRAlertsAllAgentpolicyassignments [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

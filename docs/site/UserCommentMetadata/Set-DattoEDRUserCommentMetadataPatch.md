@@ -21,13 +21,14 @@ Patch an existing model instance or insert a new one into the data source / Patc
 ### List (Default)
 
 ```
-Set-DattoEDRUserCommentMetadataPatch -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRUserCommentMetadataPatch -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Set-DattoEDRUserCommentMetadataPatch [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

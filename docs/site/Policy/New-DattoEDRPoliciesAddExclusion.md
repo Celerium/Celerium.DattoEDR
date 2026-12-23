@@ -21,7 +21,7 @@ adds a path exclusion to a Datto AV policy
 ### __AllParameterSets
 
 ```
-New-DattoEDRPoliciesAddExclusion [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPoliciesAddExclusion [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

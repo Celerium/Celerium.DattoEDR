@@ -21,7 +21,7 @@ retrieves RemoveInactiveAgents setting
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsRemoveInactiveAgents
+Get-DattoEDRSettingsRemoveInactiveAgents [<CommonParameters>]
 ```
 
 ## ALIASES

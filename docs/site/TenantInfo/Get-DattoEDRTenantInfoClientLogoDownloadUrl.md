@@ -21,7 +21,7 @@ retrieves client logo download url
 ### __AllParameterSets
 
 ```
-Get-DattoEDRTenantInfoClientLogoDownloadUrl
+Get-DattoEDRTenantInfoClientLogoDownloadUrl [<CommonParameters>]
 ```
 
 ## ALIASES

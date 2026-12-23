@@ -21,7 +21,7 @@ Fetches belongsTo relation organization
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSuppressionRulesOrganization [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRSuppressionRulesOrganization [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

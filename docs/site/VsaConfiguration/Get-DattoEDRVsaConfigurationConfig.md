@@ -21,7 +21,7 @@ Fetches VSA configuration
 ### __AllParameterSets
 
 ```
-Get-DattoEDRVsaConfigurationConfig
+Get-DattoEDRVsaConfigurationConfig [<CommonParameters>]
 ```
 
 ## ALIASES

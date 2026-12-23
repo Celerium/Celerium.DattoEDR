@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-New-DattoEDRQuarantinedFilesChangeStream [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRQuarantinedFilesChangeStream [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Fetches belongsTo relation location
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSuppressionRulesLocation [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRSuppressionRulesLocation [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

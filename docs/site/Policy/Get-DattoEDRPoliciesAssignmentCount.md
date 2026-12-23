@@ -21,7 +21,7 @@ Calls the GET method of the /api/Policies/{id}/assignmentCount endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPoliciesAssignmentCount [-Id] <string>
+Get-DattoEDRPoliciesAssignmentCount [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Verify uninstall request
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsVerifyUninstall [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsVerifyUninstall [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

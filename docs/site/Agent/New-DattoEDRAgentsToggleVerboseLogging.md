@@ -22,6 +22,7 @@ Start/stop agent verbose logging
 
 ```
 New-DattoEDRAgentsToggleVerboseLogging [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

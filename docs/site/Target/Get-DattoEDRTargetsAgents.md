@@ -21,13 +21,13 @@ Queries agents of Target / Find a related item by id for agents
 ### List (Default)
 
 ```
-Get-DattoEDRTargetsAgents [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRTargetsAgents [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRTargetsAgents [-Id] <string> [-Fk] <string>
+Get-DattoEDRTargetsAgents [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

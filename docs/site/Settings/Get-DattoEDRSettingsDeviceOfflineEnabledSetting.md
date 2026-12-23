@@ -21,7 +21,7 @@ Calls the GET method of the /api/Settings/getDeviceOfflineEnabledSetting endpoin
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsDeviceOfflineEnabledSetting
+Get-DattoEDRSettingsDeviceOfflineEnabledSetting [<CommonParameters>]
 ```
 
 ## ALIASES

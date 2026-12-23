@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentStatusMonitoringsChangeStream [[-Options] <Object>]
+Get-DattoEDRAgentStatusMonitoringsChangeStream [[-Options] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

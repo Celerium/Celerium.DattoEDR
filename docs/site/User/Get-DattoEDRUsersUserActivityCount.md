@@ -21,7 +21,7 @@ Counts userActivity of UserIdentity
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUsersUserActivityCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRUsersUserActivityCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ enables or disables and sets uninstall token for organization
 
 ```
 New-DattoEDRUninstallTokensTrackingsUpdateUninstallProtection [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

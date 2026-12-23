@@ -22,6 +22,7 @@ Calls the POST method of the /api/PsaConfiguration/mappings/accounts endpoint
 
 ```
 New-DattoEDRPsaConfigurationMappingsAccounts [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

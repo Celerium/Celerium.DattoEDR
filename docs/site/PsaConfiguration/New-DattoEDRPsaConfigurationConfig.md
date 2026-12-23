@@ -21,7 +21,7 @@ Calls the POST method of the /api/PsaConfiguration/config endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRPsaConfigurationConfig [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPsaConfigurationConfig [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

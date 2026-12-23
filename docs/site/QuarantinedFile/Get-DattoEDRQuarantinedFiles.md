@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRQuarantinedFiles [-Filter <Object>] [-AllResults]
+Get-DattoEDRQuarantinedFiles [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRQuarantinedFiles [-Id] <string> [-Filter <Object>]
+Get-DattoEDRQuarantinedFiles [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

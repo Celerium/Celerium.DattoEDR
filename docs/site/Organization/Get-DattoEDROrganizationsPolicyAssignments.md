@@ -22,6 +22,7 @@ Calls the GET method of the /api/Organizations/{id}/policyAssignments endpoint
 
 ```
 Get-DattoEDROrganizationsPolicyAssignments [-Id] <string> [-Filter <Object>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,12 +22,13 @@ Queries personalAccessTokens of UserIdentity / Find a related item by id for per
 
 ```
 Get-DattoEDRUsersPersonalAccessTokens [-Id] <string> [-Filter <Object>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRUsersPersonalAccessTokens [-Id] <string> [-Fk] <string>
+Get-DattoEDRUsersPersonalAccessTokens [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

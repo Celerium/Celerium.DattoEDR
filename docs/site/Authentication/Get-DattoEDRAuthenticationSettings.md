@@ -21,7 +21,7 @@ retrieves auth client settings
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAuthenticationSettings [[-LoginHint] <string>]
+Get-DattoEDRAuthenticationSettings [[-LoginHint] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

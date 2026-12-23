@@ -21,7 +21,7 @@ returns dashboardUpdateStatus
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsDashboardUpdateStatus
+Get-DattoEDRSettingsDashboardUpdateStatus [<CommonParameters>]
 ```
 
 ## ALIASES

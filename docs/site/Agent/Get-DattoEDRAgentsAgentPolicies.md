@@ -21,7 +21,7 @@ retrieves policies for agent
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsAgentPolicies [-Id] <string>
+Get-DattoEDRAgentsAgentPolicies [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

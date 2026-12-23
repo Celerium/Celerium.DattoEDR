@@ -22,7 +22,7 @@ Gets the saved DattoEDR configuration settings
 
 ```
 Get-DattoEDRModuleSettings [[-DattoEDRConfigPath] <string>] [[-DattoEDRConfigFile] <string>]
- [-OpenConfigFile]
+ [-OpenConfigFile] [<CommonParameters>]
 ```
 
 ## ALIASES

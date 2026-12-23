@@ -21,7 +21,7 @@ Reset user's password via a password-reset token
 ### __AllParameterSets
 
 ```
-New-DattoEDRUsersResetPassword [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRUsersResetPassword [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

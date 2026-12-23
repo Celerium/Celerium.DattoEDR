@@ -21,7 +21,7 @@ Creates a new job
 ### __AllParameterSets
 
 ```
-New-DattoEDRJobsSend [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRJobsSend [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Check if agent is alive
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsIsActive [-Id] <string>
+Get-DattoEDRAgentsIsActive [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

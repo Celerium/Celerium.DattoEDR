@@ -21,7 +21,7 @@ Counts agents of LocationDetail
 ### __AllParameterSets
 
 ```
-Get-DattoEDRLocationDetailsAgentsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRLocationDetailsAgentsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Updates array of locations
 ### __AllParameterSets
 
 ```
-Set-DattoEDRLocationsBulkSave [-Data] <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRLocationsBulkSave [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

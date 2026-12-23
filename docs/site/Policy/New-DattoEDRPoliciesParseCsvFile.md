@@ -21,7 +21,7 @@ Calls the POST method of the /api/Policies/parseCsvFile endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRPoliciesParseCsvFile [-WhatIf] [-Confirm]
+New-DattoEDRPoliciesParseCsvFile [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

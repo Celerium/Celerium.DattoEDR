@@ -22,7 +22,7 @@ Update a related item by id for agentpolicyassignments
 
 ```
 Set-DattoEDRAlertsAllAgentpolicyassignmentsById [-Id] <string> [-Fk] <string> -Data <Object>
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

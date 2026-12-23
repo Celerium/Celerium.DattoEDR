@@ -21,7 +21,7 @@ remove licenses from agents
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsUnassignLicenses [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsUnassignLicenses [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

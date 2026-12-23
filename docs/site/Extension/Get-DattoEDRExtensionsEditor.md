@@ -21,7 +21,7 @@ Fetches belongsTo relation editor
 ### __AllParameterSets
 
 ```
-Get-DattoEDRExtensionsEditor [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRExtensionsEditor [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

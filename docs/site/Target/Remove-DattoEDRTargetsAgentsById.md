@@ -22,6 +22,7 @@ Delete a related item by id for agents
 
 ```
 Remove-DattoEDRTargetsAgentsById [-Id] <string> [-Fk] <string> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

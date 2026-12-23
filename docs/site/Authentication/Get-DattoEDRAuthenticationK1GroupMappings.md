@@ -21,7 +21,7 @@ returns k1 group mappings
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAuthenticationK1GroupMappings
+Get-DattoEDRAuthenticationK1GroupMappings [<CommonParameters>]
 ```
 
 ## ALIASES

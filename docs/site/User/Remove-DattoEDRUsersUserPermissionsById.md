@@ -22,6 +22,7 @@ Delete a related item by id for userPermissions
 
 ```
 Remove-DattoEDRUsersUserPermissionsById [-Id] <string> [-Fk] <string> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

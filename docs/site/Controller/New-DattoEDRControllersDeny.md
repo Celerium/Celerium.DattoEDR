@@ -21,7 +21,7 @@ Deny a controller registration request
 ### __AllParameterSets
 
 ```
-New-DattoEDRControllersDeny [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRControllersDeny [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

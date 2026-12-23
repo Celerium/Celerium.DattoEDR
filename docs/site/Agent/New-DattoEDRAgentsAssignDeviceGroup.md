@@ -21,7 +21,7 @@ assign device group to agents
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsAssignDeviceGroup [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsAssignDeviceGroup [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

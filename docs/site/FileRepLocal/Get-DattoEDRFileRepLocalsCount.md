@@ -21,7 +21,7 @@ Count instances of the model matched by where from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRFileRepLocalsCount [[-Where] <Object>]
+Get-DattoEDRFileRepLocalsCount [[-Where] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

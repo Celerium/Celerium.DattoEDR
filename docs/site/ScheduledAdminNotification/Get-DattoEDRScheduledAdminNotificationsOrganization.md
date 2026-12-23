@@ -22,6 +22,7 @@ Fetches belongsTo relation organization
 
 ```
 Get-DattoEDRScheduledAdminNotificationsOrganization [-Id] <string> [-Refresh <bool>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

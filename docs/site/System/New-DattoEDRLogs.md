@@ -21,7 +21,7 @@ accepts logs from UI
 ### __AllParameterSets
 
 ```
-New-DattoEDRLogs [-Data] <Object> [[-Level] <string>] [-WhatIf] [-Confirm]
+New-DattoEDRLogs [-Data] <Object> [[-Level] <string>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

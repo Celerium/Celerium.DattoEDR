@@ -22,6 +22,7 @@ Calls the POST method of the /api/PsaConfiguration/mappings/severities endpoint
 
 ```
 New-DattoEDRPsaConfigurationMappingsSeverities [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

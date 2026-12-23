@@ -21,7 +21,7 @@ Calls the GET method of the /ping endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPing
+Get-DattoEDRPing [<CommonParameters>]
 ```
 
 ## ALIASES

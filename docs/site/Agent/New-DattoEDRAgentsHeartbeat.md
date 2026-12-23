@@ -21,7 +21,7 @@ Submit host updates and retrieve a job (if available)
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsHeartbeat [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsHeartbeat [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

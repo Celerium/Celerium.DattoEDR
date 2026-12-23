@@ -21,7 +21,7 @@ Check whether a model instance exists in the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentJobsExists [-Id] <string>
+Get-DattoEDRAgentJobsExists [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Export device list
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsExport [[-Filter] <string>]
+Get-DattoEDRAgentsExport [[-Filter] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

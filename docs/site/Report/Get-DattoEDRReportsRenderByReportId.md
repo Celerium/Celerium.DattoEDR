@@ -21,7 +21,7 @@ renders report
 ### __AllParameterSets
 
 ```
-Get-DattoEDRReportsRenderByReportId [-ReportId] <string>
+Get-DattoEDRReportsRenderByReportId [-ReportId] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

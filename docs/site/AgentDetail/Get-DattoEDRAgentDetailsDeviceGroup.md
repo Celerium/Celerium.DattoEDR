@@ -21,7 +21,7 @@ Fetches hasOne relation deviceGroup
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentDetailsDeviceGroup [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRAgentDetailsDeviceGroup [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

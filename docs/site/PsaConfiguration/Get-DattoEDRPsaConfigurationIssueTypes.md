@@ -21,7 +21,7 @@ Calls the GET method of the /api/PsaConfiguration/issueTypes endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationIssueTypes
+Get-DattoEDRPsaConfigurationIssueTypes [<CommonParameters>]
 ```
 
 ## ALIASES

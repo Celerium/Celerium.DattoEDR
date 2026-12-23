@@ -21,7 +21,7 @@ Clone policy
 ### __AllParameterSets
 
 ```
-New-DattoEDRPoliciesClone [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPoliciesClone [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

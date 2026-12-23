@@ -21,7 +21,7 @@ Removes the DattoEDR base URI global variable
 ### Destroy (Default)
 
 ```
-Remove-DattoEDRBaseURI [-WhatIf] [-Confirm]
+Remove-DattoEDRBaseURI [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-Get-DattoEDRRollbackFromAlertTrackingsChangeStream [[-Options] <Object>]
+Get-DattoEDRRollbackFromAlertTrackingsChangeStream [[-Options] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

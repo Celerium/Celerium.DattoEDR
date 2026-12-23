@@ -22,6 +22,7 @@ Returns a file upload url
 
 ```
 Get-DattoEDRAvSubmissionsUploadUrl [[-ExternalID] <string>] [[-Filename] <string>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

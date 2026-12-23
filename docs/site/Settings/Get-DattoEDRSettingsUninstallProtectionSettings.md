@@ -21,7 +21,7 @@ retrieves uninstall protection settings
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsUninstallProtectionSettings
+Get-DattoEDRSettingsUninstallProtectionSettings [<CommonParameters>]
 ```
 
 ## ALIASES

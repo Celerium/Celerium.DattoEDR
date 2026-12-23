@@ -22,6 +22,7 @@ Issues a token for this user that can be used for exporting data
 
 ```
 New-DattoEDRUsersDownloadToken [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

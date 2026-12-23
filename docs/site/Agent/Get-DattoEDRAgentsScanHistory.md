@@ -21,7 +21,7 @@ Returns scan history records in an array
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsScanHistory
+Get-DattoEDRAgentsScanHistory [<CommonParameters>]
 ```
 
 ## ALIASES

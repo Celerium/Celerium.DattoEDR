@@ -21,7 +21,7 @@ Counts principals of role
 ### __AllParameterSets
 
 ```
-Get-DattoEDRRolesPrincipalsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRRolesPrincipalsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

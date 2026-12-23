@@ -21,7 +21,7 @@ assigns a policy to a location
 ### __AllParameterSets
 
 ```
-New-DattoEDRPoliciesAssignToLocation [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPoliciesAssignToLocation [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

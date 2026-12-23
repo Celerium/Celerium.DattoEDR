@@ -21,7 +21,7 @@ Fetches Dwell Time KPIs
 ### __AllParameterSets
 
 ```
-Get-DattoEDRFileDwellTimesKpis
+Get-DattoEDRFileDwellTimesKpis [<CommonParameters>]
 ```
 
 ## ALIASES

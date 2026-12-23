@@ -22,6 +22,7 @@ Creates a new instance in locations of this model
 
 ```
 New-DattoEDROrganizationDetailsLocations [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

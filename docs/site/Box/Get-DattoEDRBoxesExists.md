@@ -21,7 +21,7 @@ Check whether a model instance exists in the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBoxesExists [-Id] <string>
+Get-DattoEDRBoxesExists [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -23,6 +23,7 @@ Returns a download url for the specified type and platform
 ```
 Get-DattoEDRAgentsDownloadUrl [[-Extension] <string>] [[-NativeHostPlatform] <string>]
  [[-PackageVersion] <string>] [[-Platform] <string>] [[-Source] <string>] [[-Type] <string>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

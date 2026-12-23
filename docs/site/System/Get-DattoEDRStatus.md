@@ -21,7 +21,7 @@ Calls the GET method of the /api/status endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRStatus
+Get-DattoEDRStatus [<CommonParameters>]
 ```
 
 ## ALIASES

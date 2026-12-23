@@ -21,7 +21,7 @@ Get link for agent download
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentKeysDownloadLink [-LocationId] <string> [-Processor] <string>
+Get-DattoEDRAgentKeysDownloadLink [-LocationId] <string> [-Processor] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

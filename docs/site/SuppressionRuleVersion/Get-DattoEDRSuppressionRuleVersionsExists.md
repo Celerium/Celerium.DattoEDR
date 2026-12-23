@@ -21,7 +21,7 @@ Check whether a model instance exists in the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSuppressionRuleVersionsExists [-Id] <string>
+Get-DattoEDRSuppressionRuleVersionsExists [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

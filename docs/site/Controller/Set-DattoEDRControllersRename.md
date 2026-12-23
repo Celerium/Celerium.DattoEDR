@@ -22,6 +22,7 @@ Update controller name
 
 ```
 Set-DattoEDRControllersRename [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

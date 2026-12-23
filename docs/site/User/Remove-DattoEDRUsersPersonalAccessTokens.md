@@ -21,7 +21,7 @@ Deletes all personalAccessTokens of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRUsersPersonalAccessTokens [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRUsersPersonalAccessTokens [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

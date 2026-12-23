@@ -21,7 +21,7 @@ Patch an existing model instance or insert a new one into the data source
 ### __AllParameterSets
 
 ```
-Set-DattoEDRUsersPatch [-Data] <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRUsersPatch [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Update instances of the model matched by {{where}} from the data source
 
 ```
 New-DattoEDRRollbackFromAlertTrackingsUpdate [-Data] <Object> [[-Where] <Object>] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

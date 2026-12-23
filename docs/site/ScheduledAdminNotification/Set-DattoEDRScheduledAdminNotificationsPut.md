@@ -21,13 +21,14 @@ Replace an existing model instance or insert a new one into the data source / Re
 ### List (Default)
 
 ```
-Set-DattoEDRScheduledAdminNotificationsPut -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRScheduledAdminNotificationsPut -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Set-DattoEDRScheduledAdminNotificationsPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

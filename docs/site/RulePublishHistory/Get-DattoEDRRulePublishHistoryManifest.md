@@ -21,7 +21,7 @@ Calls the GET method of the /api/RulePublishHistory/{id}/getManifest endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRRulePublishHistoryManifest [-Id] <string>
+Get-DattoEDRRulePublishHistoryManifest [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

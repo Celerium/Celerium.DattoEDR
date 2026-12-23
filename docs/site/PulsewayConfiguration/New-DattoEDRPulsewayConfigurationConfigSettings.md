@@ -22,6 +22,7 @@ Save PULSEWAY configuration settings
 
 ```
 New-DattoEDRPulsewayConfigurationConfigSettings [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

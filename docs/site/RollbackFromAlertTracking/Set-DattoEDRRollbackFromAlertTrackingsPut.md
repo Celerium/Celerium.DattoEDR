@@ -21,13 +21,14 @@ Replace an existing model instance or insert a new one into the data source / Re
 ### List (Default)
 
 ```
-Set-DattoEDRRollbackFromAlertTrackingsPut -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRRollbackFromAlertTrackingsPut -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Set-DattoEDRRollbackFromAlertTrackingsPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Calls the GET method of the /api/BmsConfiguration/mappings/severities endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBmsConfigurationMappingsSeverities
+Get-DattoEDRBmsConfigurationMappingsSeverities [<CommonParameters>]
 ```
 
 ## ALIASES

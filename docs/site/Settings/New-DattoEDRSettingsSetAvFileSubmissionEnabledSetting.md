@@ -22,6 +22,7 @@ Calls the POST method of the /api/Settings/setAvFileSubmissionEnabledSetting end
 
 ```
 New-DattoEDRSettingsSetAvFileSubmissionEnabledSetting [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

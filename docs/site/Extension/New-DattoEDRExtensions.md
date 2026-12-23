@@ -21,7 +21,7 @@ Calls the POST method of the /api/Extensions endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRExtensions [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRExtensions [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Logout a user with access token
 ### __AllParameterSets
 
 ```
-New-DattoEDRUsersLogout [-WhatIf] [-Confirm]
+New-DattoEDRUsersLogout [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

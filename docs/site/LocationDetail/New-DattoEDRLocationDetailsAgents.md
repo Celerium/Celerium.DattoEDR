@@ -22,6 +22,7 @@ Creates a new instance in agents of this model
 
 ```
 New-DattoEDRLocationDetailsAgents [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

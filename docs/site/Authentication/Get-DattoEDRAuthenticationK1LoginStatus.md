@@ -21,7 +21,7 @@ returns true if login with itc is enabled
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAuthenticationK1LoginStatus
+Get-DattoEDRAuthenticationK1LoginStatus [<CommonParameters>]
 ```
 
 ## ALIASES

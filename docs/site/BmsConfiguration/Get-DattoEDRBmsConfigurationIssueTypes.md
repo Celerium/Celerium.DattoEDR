@@ -21,7 +21,7 @@ Calls the GET method of the /api/BmsConfiguration/issueTypes endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBmsConfigurationIssueTypes
+Get-DattoEDRBmsConfigurationIssueTypes [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Deny an agent registration request
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsDeny [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsDeny [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

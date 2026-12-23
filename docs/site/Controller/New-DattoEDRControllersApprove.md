@@ -21,7 +21,7 @@ Approve a controller registration request
 ### __AllParameterSets
 
 ```
-New-DattoEDRControllersApprove [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRControllersApprove [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Signals a survey has been uploaded
 ### __AllParameterSets
 
 ```
-New-DattoEDRLocationsUploadCompleted [-WhatIf] [-Confirm]
+New-DattoEDRLocationsUploadCompleted [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

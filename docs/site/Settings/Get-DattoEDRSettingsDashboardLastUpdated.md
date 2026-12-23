@@ -21,7 +21,7 @@ returns dashboardLastUpdated
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsDashboardLastUpdated
+Get-DattoEDRSettingsDashboardLastUpdated [<CommonParameters>]
 ```
 
 ## ALIASES

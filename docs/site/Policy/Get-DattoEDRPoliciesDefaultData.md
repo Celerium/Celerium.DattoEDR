@@ -21,7 +21,7 @@ Calls the GET method of the /api/Policies/getDefaultData endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPoliciesDefaultData [-Type] <string>
+Get-DattoEDRPoliciesDefaultData [-Type] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

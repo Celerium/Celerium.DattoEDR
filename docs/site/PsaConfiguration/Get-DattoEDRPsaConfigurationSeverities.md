@@ -21,7 +21,7 @@ Returns list of EDR severities
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationSeverities
+Get-DattoEDRPsaConfigurationSeverities [<CommonParameters>]
 ```
 
 ## ALIASES

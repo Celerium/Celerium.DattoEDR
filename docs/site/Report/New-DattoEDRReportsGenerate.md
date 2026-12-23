@@ -21,7 +21,7 @@ initiates generation of a report
 ### __AllParameterSets
 
 ```
-New-DattoEDRReportsGenerate [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRReportsGenerate [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

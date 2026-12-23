@@ -22,6 +22,7 @@ Creates a new instance in deviceGroup of this model
 
 ```
 New-DattoEDRAgentsDeviceGroup [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

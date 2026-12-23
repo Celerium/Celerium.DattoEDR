@@ -21,7 +21,7 @@ Check whether a model instance exists in the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRScanHistoryTrackingsExists [-Id] <string>
+Get-DattoEDRScanHistoryTrackingsExists [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

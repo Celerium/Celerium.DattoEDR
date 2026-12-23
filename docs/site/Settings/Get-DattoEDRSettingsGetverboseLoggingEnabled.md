@@ -21,7 +21,7 @@ returns if verbose logging feature is enabled or not
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsGetverboseLoggingEnabled
+Get-DattoEDRSettingsGetverboseLoggingEnabled [<CommonParameters>]
 ```
 
 ## ALIASES

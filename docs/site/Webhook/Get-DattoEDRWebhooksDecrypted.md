@@ -21,7 +21,7 @@ Find all instances of Webhook with all columns decrypted
 ### __AllParameterSets
 
 ```
-Get-DattoEDRWebhooksDecrypted [-Id] <string> [-Where <Object>]
+Get-DattoEDRWebhooksDecrypted [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

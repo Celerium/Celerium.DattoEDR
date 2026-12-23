@@ -21,7 +21,7 @@ Fetches belongsTo relation user
 ### __AllParameterSets
 
 ```
-Get-DattoEDRScheduledNotificationsUser [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRScheduledNotificationsUser [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

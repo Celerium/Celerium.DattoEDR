@@ -21,7 +21,7 @@ Retrieve logs for an agent
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsRetrieveLogs [-Id] <string> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsRetrieveLogs [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

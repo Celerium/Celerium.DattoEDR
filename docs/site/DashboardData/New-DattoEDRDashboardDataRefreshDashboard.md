@@ -21,7 +21,7 @@ updates dashboard statistics
 ### __AllParameterSets
 
 ```
-New-DattoEDRDashboardDataRefreshDashboard [-WhatIf] [-Confirm]
+New-DattoEDRDashboardDataRefreshDashboard [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

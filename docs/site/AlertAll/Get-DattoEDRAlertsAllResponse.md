@@ -21,13 +21,13 @@ Queries response of AlertAll / Find a related item by id for response
 ### List (Default)
 
 ```
-Get-DattoEDRAlertsAllResponse [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRAlertsAllResponse [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRAlertsAllResponse [-Id] <string> [-Fk] <string>
+Get-DattoEDRAlertsAllResponse [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

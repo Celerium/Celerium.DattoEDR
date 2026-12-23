@@ -21,7 +21,7 @@ Calls the POST method of the /api/ResponseOverride/add-overrides endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRResponseOverrideAddOverrides [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRResponseOverrideAddOverrides [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

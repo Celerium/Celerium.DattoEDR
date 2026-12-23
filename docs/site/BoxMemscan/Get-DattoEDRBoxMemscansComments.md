@@ -21,13 +21,13 @@ Queries comments of BoxMemscan / Find a related item by id for comments
 ### List (Default)
 
 ```
-Get-DattoEDRBoxMemscansComments [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRBoxMemscansComments [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRBoxMemscansComments [-Id] <string> [-Fk] <string>
+Get-DattoEDRBoxMemscansComments [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

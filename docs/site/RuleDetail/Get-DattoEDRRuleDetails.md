@@ -21,7 +21,7 @@ Calls the GET method of the /api/RuleDetails endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRRuleDetails
+Get-DattoEDRRuleDetails [<CommonParameters>]
 ```
 
 ## ALIASES

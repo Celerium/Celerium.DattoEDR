@@ -21,7 +21,7 @@ Find first instance of the model matched by filter from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRTableViewFindOne [[-Filter] <Object>]
+Get-DattoEDRTableViewFindOne [[-Filter] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

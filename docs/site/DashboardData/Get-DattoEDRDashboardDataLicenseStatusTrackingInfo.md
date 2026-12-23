@@ -21,7 +21,7 @@ get license status tracking info
 ### __AllParameterSets
 
 ```
-Get-DattoEDRDashboardDataLicenseStatusTrackingInfo
+Get-DattoEDRDashboardDataLicenseStatusTrackingInfo [<CommonParameters>]
 ```
 
 ## ALIASES

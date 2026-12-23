@@ -21,7 +21,7 @@ Replace an existing model instance or insert a new one into the data source
 ### __AllParameterSets
 
 ```
-New-DattoEDRUserTasksReplaceOrCreate [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRUserTasksReplaceOrCreate [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

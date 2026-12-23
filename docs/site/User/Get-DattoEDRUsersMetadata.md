@@ -21,7 +21,7 @@ Fetch user metadata
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUsersMetadata [-Id] <string>
+Get-DattoEDRUsersMetadata [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

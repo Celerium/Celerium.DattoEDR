@@ -21,7 +21,7 @@ Count instances of the model matched by where from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRScheduledAdminNotificationsCount [[-Where] <Object>]
+Get-DattoEDRScheduledAdminNotificationsCount [[-Where] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

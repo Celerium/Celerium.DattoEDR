@@ -21,7 +21,7 @@ Returns a download url for the file
 ### __AllParameterSets
 
 ```
-Get-DattoEDRFileRepLocalsDownloadUrl [-Id] <string> [-Type <string>]
+Get-DattoEDRFileRepLocalsDownloadUrl [-Id] <string> [-Type <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

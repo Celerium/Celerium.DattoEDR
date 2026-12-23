@@ -21,7 +21,7 @@ Check whether a model instance exists in the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBoxDriversExists [-Id] <string>
+Get-DattoEDRBoxDriversExists [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

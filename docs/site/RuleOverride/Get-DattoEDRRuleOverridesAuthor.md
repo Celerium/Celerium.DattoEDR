@@ -21,7 +21,7 @@ Fetches belongsTo relation author
 ### __AllParameterSets
 
 ```
-Get-DattoEDRRuleOverridesAuthor [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRRuleOverridesAuthor [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

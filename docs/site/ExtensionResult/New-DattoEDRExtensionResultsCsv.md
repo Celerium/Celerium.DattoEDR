@@ -21,7 +21,7 @@ Downloads CSV data for the specified filter
 ### __AllParameterSets
 
 ```
-New-DattoEDRExtensionResultsCsv [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRExtensionResultsCsv [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

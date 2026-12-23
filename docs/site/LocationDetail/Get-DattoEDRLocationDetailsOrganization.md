@@ -21,7 +21,7 @@ Fetches belongsTo relation organization
 ### __AllParameterSets
 
 ```
-Get-DattoEDRLocationDetailsOrganization [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRLocationDetailsOrganization [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

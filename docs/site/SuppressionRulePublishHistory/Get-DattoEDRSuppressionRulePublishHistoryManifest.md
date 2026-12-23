@@ -21,7 +21,7 @@ Calls the GET method of the /api/SuppressionRulePublishHistory/{id}/getManifest 
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSuppressionRulePublishHistoryManifest [-Id] <string>
+Get-DattoEDRSuppressionRulePublishHistoryManifest [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

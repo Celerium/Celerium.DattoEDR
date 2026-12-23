@@ -21,7 +21,7 @@ Deletes all comments of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRAlertsComments [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRAlertsComments [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

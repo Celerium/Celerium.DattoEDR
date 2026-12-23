@@ -21,7 +21,7 @@ Get the result of an AI analysis task
 ### __AllParameterSets
 
 ```
-New-DattoEDREdrAiAssistsTaskResult [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDREdrAiAssistsTaskResult [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

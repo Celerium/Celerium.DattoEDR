@@ -21,7 +21,7 @@ Refreshes timebox data
 ### __AllParameterSets
 
 ```
-New-DattoEDRBoxesRefresh [-Id] <string> [-WhatIf] [-Confirm]
+New-DattoEDRBoxesRefresh [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

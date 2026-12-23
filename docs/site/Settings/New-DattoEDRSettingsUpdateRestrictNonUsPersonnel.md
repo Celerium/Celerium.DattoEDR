@@ -22,6 +22,7 @@ when enabled will deny instance access to users in the Global-OutsideUs group
 
 ```
 New-DattoEDRSettingsUpdateRestrictNonUsPersonnel [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

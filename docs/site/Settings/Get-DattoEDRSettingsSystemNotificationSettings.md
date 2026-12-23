@@ -21,7 +21,7 @@ Calls the GET method of the /api/Settings/getSystemNotificationSettings endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsSystemNotificationSettings
+Get-DattoEDRSettingsSystemNotificationSettings [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Delete a related item by id for accessTokens
 
 ```
 Remove-DattoEDRUsersAccessTokensById [-Id] <string> [-Fk] <string> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

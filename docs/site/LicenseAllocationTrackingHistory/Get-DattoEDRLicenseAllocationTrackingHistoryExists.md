@@ -21,7 +21,7 @@ Check whether a model instance exists in the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRLicenseAllocationTrackingHistoryExists [-Id] <string>
+Get-DattoEDRLicenseAllocationTrackingHistoryExists [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

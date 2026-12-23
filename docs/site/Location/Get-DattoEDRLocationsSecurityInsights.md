@@ -21,7 +21,7 @@ Get latest security insights for a location
 ### __AllParameterSets
 
 ```
-Get-DattoEDRLocationsSecurityInsights [-Id] <string>
+Get-DattoEDRLocationsSecurityInsights [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

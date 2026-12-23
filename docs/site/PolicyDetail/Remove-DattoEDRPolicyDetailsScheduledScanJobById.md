@@ -22,6 +22,7 @@ Delete a related item by id for scheduledScanJob
 
 ```
 Remove-DattoEDRPolicyDetailsScheduledScanJobById [-Id] <string> [-Fk] <string> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

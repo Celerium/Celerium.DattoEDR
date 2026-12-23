@@ -22,6 +22,7 @@ Fetch prompts filtered by required fields
 
 ```
 New-DattoEDREdrAiAssistsPromptsByRequiredFields [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

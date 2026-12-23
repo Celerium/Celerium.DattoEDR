@@ -21,7 +21,7 @@ Create a new instance of the model and persist it into the data source
 ### __AllParameterSets
 
 ```
-New-DattoEDRUserActionLogs [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRUserActionLogs [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

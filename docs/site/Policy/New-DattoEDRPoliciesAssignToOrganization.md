@@ -21,7 +21,7 @@ assigns a policy to an organization
 ### __AllParameterSets
 
 ```
-New-DattoEDRPoliciesAssignToOrganization [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPoliciesAssignToOrganization [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

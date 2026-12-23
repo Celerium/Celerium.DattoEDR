@@ -21,13 +21,13 @@ Queries principals of role / Find a related item by id for principals
 ### List (Default)
 
 ```
-Get-DattoEDRRolesPrincipals [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRRolesPrincipals [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRRolesPrincipals [-Id] <string> [-Fk] <string>
+Get-DattoEDRRolesPrincipals [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

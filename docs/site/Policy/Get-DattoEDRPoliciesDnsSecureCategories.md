@@ -21,7 +21,7 @@ Calls the GET method of the /api/Policies/getDnsSecureCategories endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPoliciesDnsSecureCategories
+Get-DattoEDRPoliciesDnsSecureCategories [<CommonParameters>]
 ```
 
 ## ALIASES

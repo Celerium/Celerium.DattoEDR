@@ -22,6 +22,7 @@ Creates a new instance in accessTokens of this model
 
 ```
 New-DattoEDRUsersAccessTokens [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

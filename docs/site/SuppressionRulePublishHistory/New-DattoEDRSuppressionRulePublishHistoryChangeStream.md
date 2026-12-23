@@ -22,6 +22,7 @@ Create a change stream
 
 ```
 New-DattoEDRSuppressionRulePublishHistoryChangeStream [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

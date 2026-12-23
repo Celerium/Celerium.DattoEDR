@@ -21,7 +21,7 @@ Submit Ransomware metric
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsRwMetric [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsRwMetric [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

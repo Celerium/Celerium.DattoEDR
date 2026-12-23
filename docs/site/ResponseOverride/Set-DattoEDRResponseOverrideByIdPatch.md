@@ -22,6 +22,7 @@ Calls the PATCH method of the /api/ResponseOverride/{id} endpoint
 
 ```
 Set-DattoEDRResponseOverrideByIdPatch [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

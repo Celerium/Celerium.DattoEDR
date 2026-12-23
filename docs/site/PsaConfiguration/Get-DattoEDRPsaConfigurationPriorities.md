@@ -21,7 +21,7 @@ Returns list of PSA priorities
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationPriorities
+Get-DattoEDRPsaConfigurationPriorities [<CommonParameters>]
 ```
 
 ## ALIASES

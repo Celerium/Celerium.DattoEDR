@@ -21,13 +21,13 @@ Queries accessTokens of UserIdentity / Find a related item by id for accessToken
 ### List (Default)
 
 ```
-Get-DattoEDRUsersAccessTokens [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRUsersAccessTokens [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRUsersAccessTokens [-Id] <string> [-Fk] <string>
+Get-DattoEDRUsersAccessTokens [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

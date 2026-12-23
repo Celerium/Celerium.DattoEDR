@@ -21,7 +21,7 @@ Check whether a model instance exists in the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRRuleActionsExists [-Id] <string>
+Get-DattoEDRRuleActionsExists [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

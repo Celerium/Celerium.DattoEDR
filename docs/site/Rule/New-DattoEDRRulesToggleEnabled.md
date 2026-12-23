@@ -21,7 +21,7 @@ Calls the POST method of the /api/Rules/toggleEnabled endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRRulesToggleEnabled [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRRulesToggleEnabled [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

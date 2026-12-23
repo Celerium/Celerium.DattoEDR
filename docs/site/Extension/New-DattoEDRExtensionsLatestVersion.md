@@ -21,7 +21,7 @@ gets the latest version for an extension
 ### __AllParameterSets
 
 ```
-New-DattoEDRExtensionsLatestVersion [-Id] <string> [-WhatIf] [-Confirm]
+New-DattoEDRExtensionsLatestVersion [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Marks a job as failed
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsFailJob [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsFailJob [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

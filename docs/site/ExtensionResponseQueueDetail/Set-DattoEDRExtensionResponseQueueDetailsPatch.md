@@ -22,12 +22,14 @@ Patch an existing model instance or insert a new one into the data source / Patc
 
 ```
 Set-DattoEDRExtensionResponseQueueDetailsPatch -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Set-DattoEDRExtensionResponseQueueDetailsPatch [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

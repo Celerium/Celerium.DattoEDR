@@ -21,7 +21,7 @@ Counts locations of Organization
 ### __AllParameterSets
 
 ```
-Get-DattoEDROrganizationsLocationsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDROrganizationsLocationsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

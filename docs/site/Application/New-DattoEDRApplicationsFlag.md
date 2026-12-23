@@ -22,6 +22,7 @@ Sets flag for model
 
 ```
 New-DattoEDRApplicationsFlag [-ApplicationId] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

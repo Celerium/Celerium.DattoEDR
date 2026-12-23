@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsChangeStream [[-Options] <Object>]
+Get-DattoEDRSettingsChangeStream [[-Options] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

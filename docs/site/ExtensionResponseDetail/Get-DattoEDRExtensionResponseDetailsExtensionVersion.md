@@ -22,6 +22,7 @@ Fetches belongsTo relation extensionVersion
 
 ```
 Get-DattoEDRExtensionResponseDetailsExtensionVersion [-Id] <string> [-Refresh <bool>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Save VSA configuration settings
 
 ```
 New-DattoEDRVsaConfigurationConfigSettings [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

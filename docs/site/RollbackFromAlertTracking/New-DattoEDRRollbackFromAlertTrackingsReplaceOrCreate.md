@@ -22,6 +22,7 @@ Replace an existing model instance or insert a new one into the data source
 
 ```
 New-DattoEDRRollbackFromAlertTrackingsReplaceOrCreate [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

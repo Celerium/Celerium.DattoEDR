@@ -21,7 +21,7 @@ Disconnects PULSEWAY integration
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPulsewayConfigurationDisconnect [-WhatIf] [-Confirm]
+Get-DattoEDRPulsewayConfigurationDisconnect [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

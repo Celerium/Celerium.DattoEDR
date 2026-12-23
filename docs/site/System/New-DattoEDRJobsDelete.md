@@ -21,7 +21,7 @@ Deletes a job by name and id
 ### __AllParameterSets
 
 ```
-New-DattoEDRJobsDelete [-Name] <string> [-Id] <string> [-WhatIf] [-Confirm]
+New-DattoEDRJobsDelete [-Name] <string> [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

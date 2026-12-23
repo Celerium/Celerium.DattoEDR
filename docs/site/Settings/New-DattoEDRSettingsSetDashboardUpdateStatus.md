@@ -22,6 +22,7 @@ updates dashboardUpdateStatus
 
 ```
 New-DattoEDRSettingsSetDashboardUpdateStatus [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ assign licenses to agents
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsAssignLicenses [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsAssignLicenses [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

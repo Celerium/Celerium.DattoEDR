@@ -21,7 +21,7 @@ Calls the POST method of the /api/Rules/getRulesExportPayload endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRRulesRulesExportPayload [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRRulesRulesExportPayload [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

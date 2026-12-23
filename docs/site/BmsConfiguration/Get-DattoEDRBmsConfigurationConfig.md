@@ -21,7 +21,7 @@ Fetches BMI configuration
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBmsConfigurationConfig
+Get-DattoEDRBmsConfigurationConfig [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Flags all files that match the supplied where condition
 
 ```
 New-DattoEDRBoxProcessesFlag [[-FlagId] <string>] [[-Where] <Object>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

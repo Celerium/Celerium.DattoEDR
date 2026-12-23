@@ -22,6 +22,7 @@ enables or disables and sets size limit for automatic file analysis during scans
 
 ```
 New-DattoEDRSettingsUpdateAutomaticFileAnalysis [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

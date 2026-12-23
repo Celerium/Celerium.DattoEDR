@@ -21,7 +21,7 @@ Calls the POST method of the /api/Authentication/k1GroupsEnabled endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRAuthenticationK1GroupsEnabled [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAuthenticationK1GroupsEnabled [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

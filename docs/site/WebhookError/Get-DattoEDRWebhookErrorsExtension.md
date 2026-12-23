@@ -21,7 +21,7 @@ Fetches belongsTo relation extension
 ### __AllParameterSets
 
 ```
-Get-DattoEDRWebhookErrorsExtension [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRWebhookErrorsExtension [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Calls the POST method of the /api/Settings/setDeviceIsolatedEnabledSetting endpo
 
 ```
 New-DattoEDRSettingsSetDeviceIsolatedEnabledSetting [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

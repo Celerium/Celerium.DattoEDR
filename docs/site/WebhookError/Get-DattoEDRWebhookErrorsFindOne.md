@@ -21,7 +21,7 @@ Find first instance of the model matched by filter from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRWebhookErrorsFindOne [[-Filter] <Object>]
+Get-DattoEDRWebhookErrorsFindOne [[-Filter] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

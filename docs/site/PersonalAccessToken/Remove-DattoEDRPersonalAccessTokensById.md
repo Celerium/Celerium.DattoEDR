@@ -21,7 +21,7 @@ Delete a model instance by {{id}} from the data source
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRPersonalAccessTokensById [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRPersonalAccessTokensById [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

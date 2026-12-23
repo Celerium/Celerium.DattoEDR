@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-New-DattoEDRBoxMemscansChangeStream [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRBoxMemscansChangeStream [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

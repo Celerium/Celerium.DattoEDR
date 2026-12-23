@@ -21,13 +21,13 @@ Queries roleMappings of UserIdentity / Find a related item by id for roleMapping
 ### List (Default)
 
 ```
-Get-DattoEDRUsersRoleMappings [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRUsersRoleMappings [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRUsersRoleMappings [-Id] <string> [-Fk] <string>
+Get-DattoEDRUsersRoleMappings [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Returns tenant summary records in an array
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsTenantSummary
+Get-DattoEDRAgentsTenantSummary [<CommonParameters>]
 ```
 
 ## ALIASES

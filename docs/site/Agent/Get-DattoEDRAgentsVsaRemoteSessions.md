@@ -21,7 +21,7 @@ Get remote sessions for VSA agent
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsVsaRemoteSessions [-Id] <string>
+Get-DattoEDRAgentsVsaRemoteSessions [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

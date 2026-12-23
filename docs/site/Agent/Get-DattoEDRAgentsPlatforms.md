@@ -21,7 +21,7 @@ List of agent platforms
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsPlatforms
+Get-DattoEDRAgentsPlatforms [<CommonParameters>]
 ```
 
 ## ALIASES

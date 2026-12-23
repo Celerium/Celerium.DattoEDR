@@ -21,7 +21,7 @@ Calls the POST method of the /api/PersonalAccessTokens/generate endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRPersonalAccessTokensGenerate [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPersonalAccessTokensGenerate [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

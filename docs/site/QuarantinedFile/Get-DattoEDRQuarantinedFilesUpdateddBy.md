@@ -21,7 +21,7 @@ Fetches belongsTo relation updateddBy
 ### __AllParameterSets
 
 ```
-Get-DattoEDRQuarantinedFilesUpdateddBy [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRQuarantinedFilesUpdateddBy [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

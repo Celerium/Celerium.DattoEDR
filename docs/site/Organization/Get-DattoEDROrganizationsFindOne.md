@@ -21,7 +21,7 @@ Find first instance of the model matched by filter from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDROrganizationsFindOne [[-Filter] <Object>]
+Get-DattoEDROrganizationsFindOne [[-Filter] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

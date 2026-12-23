@@ -22,12 +22,13 @@ Queries versions of SuppressionRule / Find a related item by id for versions
 
 ```
 Get-DattoEDRSuppressionRulesVersions [-Id] <string> [-Filter <Object>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRSuppressionRulesVersions [-Id] <string> [-Fk] <string>
+Get-DattoEDRSuppressionRulesVersions [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

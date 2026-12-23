@@ -22,6 +22,7 @@ Update deviceGroup of this model
 
 ```
 Set-DattoEDRAgentsDeviceGroup [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

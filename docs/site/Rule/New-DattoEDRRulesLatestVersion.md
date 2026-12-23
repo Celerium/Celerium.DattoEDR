@@ -22,6 +22,7 @@ gets the latest version for a rule
 
 ```
 New-DattoEDRRulesLatestVersion [-Id] <string> [-Filter <Object>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

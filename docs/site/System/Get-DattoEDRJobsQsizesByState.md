@@ -21,7 +21,7 @@ Gets job queue sizes by state
 ### __AllParameterSets
 
 ```
-Get-DattoEDRJobsQsizesByState
+Get-DattoEDRJobsQsizesByState [<CommonParameters>]
 ```
 
 ## ALIASES

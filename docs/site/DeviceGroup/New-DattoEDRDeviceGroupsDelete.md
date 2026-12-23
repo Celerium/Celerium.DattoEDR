@@ -21,7 +21,7 @@ destroy device groups by filter
 ### __AllParameterSets
 
 ```
-New-DattoEDRDeviceGroupsDelete [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRDeviceGroupsDelete [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Get security insights history for a location
 ### __AllParameterSets
 
 ```
-Get-DattoEDRLocationsSecurityInsightsHistory [-Id] <string> [-Days <double>]
+Get-DattoEDRLocationsSecurityInsightsHistory [-Id] <string> [-Days <double>] [<CommonParameters>]
 ```
 
 ## ALIASES

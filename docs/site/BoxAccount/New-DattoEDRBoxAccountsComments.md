@@ -22,6 +22,7 @@ Creates a new instance in comments of this model
 
 ```
 New-DattoEDRBoxAccountsComments [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

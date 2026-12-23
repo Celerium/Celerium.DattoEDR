@@ -21,7 +21,7 @@ Creates a new instance in versions of this model
 ### __AllParameterSets
 
 ```
-New-DattoEDRRulesVersions [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+New-DattoEDRRulesVersions [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

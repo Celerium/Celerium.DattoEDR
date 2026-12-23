@@ -21,7 +21,7 @@ Assigns one more agent keys to a location
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentKeysAssignTarget [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentKeysAssignTarget [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

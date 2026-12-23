@@ -21,7 +21,7 @@ Calls the POST method of the /api/PsaConfiguration/unmap endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRPsaConfigurationUnmap [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPsaConfigurationUnmap [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

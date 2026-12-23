@@ -21,7 +21,7 @@ Sets a policy as default for given policy type
 ### __AllParameterSets
 
 ```
-New-DattoEDRPoliciesSetDefault [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPoliciesSetDefault [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

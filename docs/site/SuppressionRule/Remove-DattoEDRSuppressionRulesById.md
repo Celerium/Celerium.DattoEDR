@@ -21,7 +21,7 @@ Delete a model instance by {{id}} from the data source
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRSuppressionRulesById [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRSuppressionRulesById [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

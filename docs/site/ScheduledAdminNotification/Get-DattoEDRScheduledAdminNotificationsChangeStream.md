@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-Get-DattoEDRScheduledAdminNotificationsChangeStream [[-Options] <Object>]
+Get-DattoEDRScheduledAdminNotificationsChangeStream [[-Options] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

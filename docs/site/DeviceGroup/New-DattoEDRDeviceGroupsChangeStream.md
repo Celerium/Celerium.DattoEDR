@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-New-DattoEDRDeviceGroupsChangeStream [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRDeviceGroupsChangeStream [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

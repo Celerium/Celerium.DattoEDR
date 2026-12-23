@@ -21,7 +21,7 @@ Removes the API token from the global variables
 ### Destroy (Default)
 
 ```
-Remove-DattoEDRAPIKey [-WhatIf] [-Confirm]
+Remove-DattoEDRAPIKey [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,13 +21,13 @@ Replace an existing model instance or insert a new one into the data source / Re
 ### List (Default)
 
 ```
-Set-DattoEDRWebhooksPut -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRWebhooksPut -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Set-DattoEDRWebhooksPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRWebhooksPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

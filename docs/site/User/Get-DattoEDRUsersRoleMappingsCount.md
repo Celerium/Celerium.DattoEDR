@@ -21,7 +21,7 @@ Counts roleMappings of UserIdentity
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUsersRoleMappingsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRUsersRoleMappingsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

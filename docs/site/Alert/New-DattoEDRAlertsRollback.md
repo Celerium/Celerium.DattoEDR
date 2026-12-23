@@ -21,7 +21,7 @@ Executes rollback action for ransomware alerts
 ### __AllParameterSets
 
 ```
-New-DattoEDRAlertsRollback [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAlertsRollback [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

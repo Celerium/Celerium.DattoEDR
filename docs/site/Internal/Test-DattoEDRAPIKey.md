@@ -21,7 +21,7 @@ Test the DattoEDR API token
 ### Test (Default)
 
 ```
-Test-DattoEDRAPIKey [[-BaseUri] <string>]
+Test-DattoEDRAPIKey [[-BaseUri] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

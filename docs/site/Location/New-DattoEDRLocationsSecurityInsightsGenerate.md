@@ -22,6 +22,7 @@ Manually trigger security insights generation for a location
 
 ```
 New-DattoEDRLocationsSecurityInsightsGenerate [-Id] <string> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

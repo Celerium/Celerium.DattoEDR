@@ -22,12 +22,13 @@ Queries results of ExtensionVersion / Find a related item by id for results
 
 ```
 Get-DattoEDRExtensionVersionsResults [-Id] <string> [-Filter <Object>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRExtensionVersionsResults [-Id] <string> [-Fk] <string>
+Get-DattoEDRExtensionVersionsResults [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

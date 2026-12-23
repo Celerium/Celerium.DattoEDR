@@ -21,7 +21,7 @@ gets user activity
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUserActivitiesActivity [[-Filter] <Object>]
+Get-DattoEDRUserActivitiesActivity [[-Filter] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

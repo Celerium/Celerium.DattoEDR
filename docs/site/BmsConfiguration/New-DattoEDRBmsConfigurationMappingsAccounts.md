@@ -22,6 +22,7 @@ Calls the POST method of the /api/BmsConfiguration/mappings/accounts endpoint
 
 ```
 New-DattoEDRBmsConfigurationMappingsAccounts [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,13 +21,13 @@ Replace an existing model instance or insert a new one into the data source / Re
 ### List (Default)
 
 ```
-Set-DattoEDRBoxMemscansPut -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRBoxMemscansPut -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Set-DattoEDRBoxMemscansPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRBoxMemscansPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Counts comments of AlertAll
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAlertsAllCommentsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRAlertsAllCommentsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

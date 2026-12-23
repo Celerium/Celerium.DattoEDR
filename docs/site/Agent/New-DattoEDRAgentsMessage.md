@@ -21,7 +21,7 @@ Allow agent to log important data to the backend
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsMessage [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsMessage [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

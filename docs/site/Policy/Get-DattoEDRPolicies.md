@@ -21,13 +21,13 @@ Calls the GET method of the /api/Policies endpoint / Calls the GET method of the
 ### List (Default)
 
 ```
-Get-DattoEDRPolicies [-Filter <Object>]
+Get-DattoEDRPolicies [-Filter <Object>] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRPolicies [-Id] <string>
+Get-DattoEDRPolicies [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

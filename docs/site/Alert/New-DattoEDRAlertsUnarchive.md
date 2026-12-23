@@ -21,7 +21,7 @@ Unarchives alerts
 ### __AllParameterSets
 
 ```
-New-DattoEDRAlertsUnarchive [[-Where] <Object>] [-WhatIf] [-Confirm]
+New-DattoEDRAlertsUnarchive [[-Where] <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

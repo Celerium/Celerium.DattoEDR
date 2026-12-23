@@ -22,7 +22,7 @@ Update a related item by id for userPermissions
 
 ```
 Set-DattoEDRUsersUserPermissionsById [-Id] <string> [-Fk] <string> -Data <Object> [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Export Datto AV Scan History to report
 
 ```
 New-DattoEDRScanHistoryTrackingsExportReport [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

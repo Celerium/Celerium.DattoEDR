@@ -21,7 +21,7 @@ Signals survey upload completed
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsUploadCompleted [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsUploadCompleted [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

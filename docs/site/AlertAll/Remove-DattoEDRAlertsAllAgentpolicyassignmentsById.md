@@ -22,7 +22,7 @@ Delete a related item by id for agentpolicyassignments
 
 ```
 Remove-DattoEDRAlertsAllAgentpolicyassignmentsById [-Id] <string> [-Fk] <string> [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

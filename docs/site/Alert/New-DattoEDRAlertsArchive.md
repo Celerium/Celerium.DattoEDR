@@ -21,7 +21,7 @@ Archives alerts
 ### __AllParameterSets
 
 ```
-New-DattoEDRAlertsArchive [[-Where] <Object>] [-WhatIf] [-Confirm]
+New-DattoEDRAlertsArchive [[-Where] <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

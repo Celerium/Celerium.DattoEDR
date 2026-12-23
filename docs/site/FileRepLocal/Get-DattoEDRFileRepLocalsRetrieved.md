@@ -21,7 +21,7 @@ Checks if a file has been retrieved
 ### __AllParameterSets
 
 ```
-Get-DattoEDRFileRepLocalsRetrieved [-Id] <string>
+Get-DattoEDRFileRepLocalsRetrieved [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

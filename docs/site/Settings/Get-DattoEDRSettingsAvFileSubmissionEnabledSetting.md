@@ -21,7 +21,7 @@ Calls the GET method of the /api/Settings/getAvFileSubmissionEnabledSetting endp
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsAvFileSubmissionEnabledSetting
+Get-DattoEDRSettingsAvFileSubmissionEnabledSetting [<CommonParameters>]
 ```
 
 ## ALIASES

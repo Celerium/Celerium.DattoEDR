@@ -21,7 +21,7 @@ Returns survey upload urls in an array
 ### __AllParameterSets
 
 ```
-Get-DattoEDRLocationsUploadUrl [[-Filename] <string>] [[-Type] <string>]
+Get-DattoEDRLocationsUploadUrl [[-Filename] <string>] [[-Type] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

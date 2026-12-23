@@ -21,7 +21,7 @@ Calls the GET method of the /api/Settings/getApiTokenExpiredEnabledSetting endpo
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsApiTokenExpiredEnabledSetting
+Get-DattoEDRSettingsApiTokenExpiredEnabledSetting [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Handles AV alerts agent response actions
 ### __AllParameterSets
 
 ```
-New-DattoEDRAlertsResponse [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAlertsResponse [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,12 +22,14 @@ Replace an existing model instance or insert a new one into the data source / Re
 
 ```
 Set-DattoEDRSuppressionRulePublishHistoryPut -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Set-DattoEDRSuppressionRulePublishHistoryPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Deletes all results of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRExtensionVersionsResults [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRExtensionVersionsResults [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

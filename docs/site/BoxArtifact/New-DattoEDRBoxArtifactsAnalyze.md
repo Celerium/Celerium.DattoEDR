@@ -21,7 +21,7 @@ Submits all files for advanced analysis that match the where condition up to a m
 ### __AllParameterSets
 
 ```
-New-DattoEDRBoxArtifactsAnalyze [[-Where] <Object>] [-WhatIf] [-Confirm]
+New-DattoEDRBoxArtifactsAnalyze [[-Where] <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

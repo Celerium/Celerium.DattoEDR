@@ -21,7 +21,7 @@ Deletes deviceGroup of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRAgentsDeviceGroup [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRAgentsDeviceGroup [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

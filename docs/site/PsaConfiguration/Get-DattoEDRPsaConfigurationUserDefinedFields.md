@@ -21,7 +21,7 @@ Calls the GET method of the /api/PsaConfiguration/userDefinedFields endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationUserDefinedFields
+Get-DattoEDRPsaConfigurationUserDefinedFields [<CommonParameters>]
 ```
 
 ## ALIASES

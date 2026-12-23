@@ -21,13 +21,13 @@ Queries versions of Extension / Find a related item by id for versions
 ### List (Default)
 
 ```
-Get-DattoEDRExtensionsVersions [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRExtensionsVersions [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRExtensionsVersions [-Id] <string> [-Fk] <string>
+Get-DattoEDRExtensionsVersions [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

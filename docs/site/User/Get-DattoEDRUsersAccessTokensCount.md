@@ -21,7 +21,7 @@ Counts accessTokens of UserIdentity
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUsersAccessTokensCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRUsersAccessTokensCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

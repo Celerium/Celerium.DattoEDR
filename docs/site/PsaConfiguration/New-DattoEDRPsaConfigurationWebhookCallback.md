@@ -22,6 +22,7 @@ Calls the POST method of the /api/PsaConfiguration/webhook/callback endpoint
 
 ```
 New-DattoEDRPsaConfigurationWebhookCallback [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

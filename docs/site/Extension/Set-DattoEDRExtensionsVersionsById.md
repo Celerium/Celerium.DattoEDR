@@ -22,6 +22,7 @@ Update a related item by id for versions
 
 ```
 Set-DattoEDRExtensionsVersionsById [-Id] <string> [-Fk] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

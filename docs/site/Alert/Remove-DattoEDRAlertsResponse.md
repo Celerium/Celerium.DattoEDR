@@ -21,7 +21,7 @@ Deletes all response of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRAlertsResponse [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRAlertsResponse [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

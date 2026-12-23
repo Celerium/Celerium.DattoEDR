@@ -21,7 +21,7 @@ Update agent of this model
 ### __AllParameterSets
 
 ```
-Set-DattoEDRAlertsAllAgent [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRAlertsAllAgent [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

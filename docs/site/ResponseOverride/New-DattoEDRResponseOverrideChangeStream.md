@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-New-DattoEDRResponseOverrideChangeStream [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRResponseOverrideChangeStream [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

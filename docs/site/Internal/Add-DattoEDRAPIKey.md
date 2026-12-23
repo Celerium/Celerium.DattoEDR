@@ -21,13 +21,13 @@ Sets your API token used to authenticate all API calls
 ### AsPlainText (Default)
 
 ```
-Add-DattoEDRAPIKey [-ApiKey <string>]
+Add-DattoEDRAPIKey [-ApiKey <string>] [<CommonParameters>]
 ```
 
 ### AsSecureString
 
 ```
-Add-DattoEDRAPIKey -ApiKeySecureString <securestring>
+Add-DattoEDRAPIKey -ApiKeySecureString <securestring> [<CommonParameters>]
 ```
 
 ## ALIASES

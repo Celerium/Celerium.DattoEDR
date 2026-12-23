@@ -21,7 +21,7 @@ Submits this file for advanced analysis
 ### __AllParameterSets
 
 ```
-New-DattoEDRFileRepLocalsAnalyze [-Id] <string> [-WhatIf] [-Confirm]
+New-DattoEDRFileRepLocalsAnalyze [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

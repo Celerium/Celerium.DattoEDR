@@ -21,7 +21,7 @@ K1 OAuth callback endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAuthenticationK1callback [-Code] <string> [-State] <string>
+Get-DattoEDRAuthenticationK1callback [-Code] <string> [-State] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

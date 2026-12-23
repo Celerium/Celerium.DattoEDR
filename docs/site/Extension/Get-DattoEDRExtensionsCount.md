@@ -21,7 +21,7 @@ Count instances of the model matched by where from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRExtensionsCount [[-Where] <Object>]
+Get-DattoEDRExtensionsCount [[-Where] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

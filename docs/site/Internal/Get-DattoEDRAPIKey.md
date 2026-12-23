@@ -21,7 +21,7 @@ Gets the DattoEDR API token
 ### Index (Default)
 
 ```
-Get-DattoEDRAPIKey [-AsPlainText]
+Get-DattoEDRAPIKey [-AsPlainText] [<CommonParameters>]
 ```
 
 ## ALIASES

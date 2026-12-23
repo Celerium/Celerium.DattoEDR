@@ -21,7 +21,7 @@ Assigns one or more policies to locations specified by locationsFilter
 ### __AllParameterSets
 
 ```
-New-DattoEDRLocationsAssignPolicies [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRLocationsAssignPolicies [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

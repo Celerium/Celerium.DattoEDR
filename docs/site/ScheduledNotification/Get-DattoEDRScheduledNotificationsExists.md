@@ -21,7 +21,7 @@ Check whether a model instance exists in the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRScheduledNotificationsExists [-Id] <string>
+Get-DattoEDRScheduledNotificationsExists [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

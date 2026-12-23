@@ -21,7 +21,7 @@ Deletes all locations of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDROrganizationDetailsLocations [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDROrganizationDetailsLocations [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

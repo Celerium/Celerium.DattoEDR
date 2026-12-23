@@ -21,7 +21,7 @@ retrieves rules for agent
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsRules [[-Local] <bool>]
+Get-DattoEDRAgentsRules [[-Local] <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

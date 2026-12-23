@@ -21,7 +21,7 @@ Calls the POST method of the /api/Policies/toggleEnabled endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRPoliciesToggleEnabled [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPoliciesToggleEnabled [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

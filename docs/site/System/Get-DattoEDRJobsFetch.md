@@ -22,6 +22,7 @@ Fetches a job by name
 
 ```
 Get-DattoEDRJobsFetch [[-Batch] <double>] [[-Name] <string>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

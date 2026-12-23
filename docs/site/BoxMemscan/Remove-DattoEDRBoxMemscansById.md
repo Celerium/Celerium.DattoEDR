@@ -21,7 +21,7 @@ Delete a model instance by {{id}} from the data source
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRBoxMemscansById [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRBoxMemscansById [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

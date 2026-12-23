@@ -21,13 +21,13 @@ Queries userActivity of UserIdentity / Find a related item by id for userActivit
 ### List (Default)
 
 ```
-Get-DattoEDRUsersUserActivity [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRUsersUserActivity [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRUsersUserActivity [-Id] <string> [-Fk] <string>
+Get-DattoEDRUsersUserActivity [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

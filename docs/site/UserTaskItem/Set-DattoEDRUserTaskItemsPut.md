@@ -21,13 +21,13 @@ Replace an existing model instance or insert a new one into the data source / Re
 ### List (Default)
 
 ```
-Set-DattoEDRUserTaskItemsPut -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRUserTaskItemsPut -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Set-DattoEDRUserTaskItemsPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRUserTaskItemsPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

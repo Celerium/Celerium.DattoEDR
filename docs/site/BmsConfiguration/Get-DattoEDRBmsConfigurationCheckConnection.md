@@ -21,7 +21,7 @@ Test BMI connection with current configuration
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBmsConfigurationCheckConnection
+Get-DattoEDRBmsConfigurationCheckConnection [<CommonParameters>]
 ```
 
 ## ALIASES

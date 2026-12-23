@@ -21,7 +21,7 @@ VSA callback endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRVsaConfigurationAuthcode [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRVsaConfigurationAuthcode [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

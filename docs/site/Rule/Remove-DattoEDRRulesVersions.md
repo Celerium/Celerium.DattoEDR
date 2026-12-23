@@ -21,7 +21,7 @@ Deletes all versions of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRRulesVersions [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRRulesVersions [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

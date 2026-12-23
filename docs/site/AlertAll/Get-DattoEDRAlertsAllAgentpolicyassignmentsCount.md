@@ -22,6 +22,7 @@ Counts agentpolicyassignments of AlertAll
 
 ```
 Get-DattoEDRAlertsAllAgentpolicyassignmentsCount [-Id] <string> [-Where <Object>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

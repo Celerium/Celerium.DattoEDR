@@ -21,7 +21,7 @@ Calls the GET method of the /api/BmsConfiguration/accounttypes endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBmsConfigurationAccounttypes
+Get-DattoEDRBmsConfigurationAccounttypes [<CommonParameters>]
 ```
 
 ## ALIASES

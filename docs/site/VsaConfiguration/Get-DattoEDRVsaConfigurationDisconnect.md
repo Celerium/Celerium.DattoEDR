@@ -21,7 +21,7 @@ Disconnects VSA integration
 ### __AllParameterSets
 
 ```
-Get-DattoEDRVsaConfigurationDisconnect [-WhatIf] [-Confirm]
+Get-DattoEDRVsaConfigurationDisconnect [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

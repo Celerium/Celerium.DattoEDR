@@ -22,12 +22,13 @@ Queries locations of OrganizationDetail / Find a related item by id for location
 
 ```
 Get-DattoEDROrganizationDetailsLocations [-Id] <string> [-Filter <Object>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDROrganizationDetailsLocations [-Id] <string> [-Fk] <string>
+Get-DattoEDROrganizationDetailsLocations [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

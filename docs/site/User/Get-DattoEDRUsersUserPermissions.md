@@ -22,12 +22,13 @@ Queries userPermissions of UserIdentity / Find a related item by id for userPerm
 
 ```
 Get-DattoEDRUsersUserPermissions [-Id] <string> [-Filter <Object>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRUsersUserPermissions [-Id] <string> [-Fk] <string>
+Get-DattoEDRUsersUserPermissions [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

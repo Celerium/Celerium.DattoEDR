@@ -22,6 +22,7 @@ Calls the POST method of the /api/PsaConfiguration/refreshAccount endpoint
 
 ```
 New-DattoEDRPsaConfigurationRefreshAccount [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

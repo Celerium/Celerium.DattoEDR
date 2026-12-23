@@ -21,13 +21,13 @@ Calls the GET method of the /api/SuppressionRules endpoint / Calls the GET metho
 ### List (Default)
 
 ```
-Get-DattoEDRSuppressionRules
+Get-DattoEDRSuppressionRules [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRSuppressionRules [-Id] <string>
+Get-DattoEDRSuppressionRules [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

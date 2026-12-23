@@ -21,7 +21,7 @@ Scan Organizations
 ### __AllParameterSets
 
 ```
-New-DattoEDROrganizationsScan [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDROrganizationsScan [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

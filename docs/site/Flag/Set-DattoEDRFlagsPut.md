@@ -21,13 +21,13 @@ Replace an existing model instance or insert a new one into the data source / Re
 ### List (Default)
 
 ```
-Set-DattoEDRFlagsPut -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRFlagsPut -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Set-DattoEDRFlagsPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRFlagsPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

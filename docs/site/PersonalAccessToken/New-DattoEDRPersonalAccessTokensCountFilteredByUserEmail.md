@@ -22,6 +22,7 @@ Calls the POST method of the /api/PersonalAccessTokens/CountFilteredByUserEmail 
 
 ```
 New-DattoEDRPersonalAccessTokensCountFilteredByUserEmail [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ notify the api that an item has been quarantined
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsQuarantineItem [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsQuarantineItem [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

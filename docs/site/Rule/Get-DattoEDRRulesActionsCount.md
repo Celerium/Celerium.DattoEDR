@@ -21,7 +21,7 @@ Counts actions of Rule
 ### __AllParameterSets
 
 ```
-Get-DattoEDRRulesActionsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRRulesActionsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

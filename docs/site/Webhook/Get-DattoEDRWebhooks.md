@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRWebhooks [-Filter <Object>] [-AllResults]
+Get-DattoEDRWebhooks [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRWebhooks [-Id] <string> [-Filter <Object>]
+Get-DattoEDRWebhooks [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

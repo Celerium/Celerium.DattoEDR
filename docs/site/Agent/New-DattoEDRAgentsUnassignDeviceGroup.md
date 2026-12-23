@@ -21,7 +21,7 @@ remove device group from agents
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsUnassignDeviceGroup [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsUnassignDeviceGroup [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

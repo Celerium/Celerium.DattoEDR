@@ -22,12 +22,13 @@ Queries agents of TargetArchive / Find a related item by id for agents
 
 ```
 Get-DattoEDRTargetsArchiveAgents [-Id] <string> [-Filter <Object>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRTargetsArchiveAgents [-Id] <string> [-Fk] <string>
+Get-DattoEDRTargetsArchiveAgents [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

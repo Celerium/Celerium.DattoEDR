@@ -21,7 +21,7 @@ retrieves the timestamp for when rules were last published
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsRulePublishDate
+Get-DattoEDRSettingsRulePublishDate [<CommonParameters>]
 ```
 
 ## ALIASES

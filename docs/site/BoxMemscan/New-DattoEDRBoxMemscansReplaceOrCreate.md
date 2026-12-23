@@ -21,7 +21,7 @@ Replace an existing model instance or insert a new one into the data source
 ### __AllParameterSets
 
 ```
-New-DattoEDRBoxMemscansReplaceOrCreate [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRBoxMemscansReplaceOrCreate [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

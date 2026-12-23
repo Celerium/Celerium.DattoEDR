@@ -22,6 +22,7 @@ Login a user with username/email and password
 
 ```
 New-DattoEDRUsersLogin [-Data] <Object> [[-Include] <Object>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

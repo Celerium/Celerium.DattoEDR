@@ -21,7 +21,7 @@ retrieves AMSI keywords for agent
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsAmsiKeywords
+Get-DattoEDRAgentsAmsiKeywords [<CommonParameters>]
 ```
 
 ## ALIASES

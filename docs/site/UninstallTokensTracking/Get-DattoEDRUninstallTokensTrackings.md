@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRUninstallTokensTrackings [-Filter <Object>] [-AllResults]
+Get-DattoEDRUninstallTokensTrackings [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRUninstallTokensTrackings [-Id] <string> [-Filter <Object>]
+Get-DattoEDRUninstallTokensTrackings [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

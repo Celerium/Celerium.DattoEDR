@@ -21,7 +21,7 @@ gets the latest version for a suppression rule
 ### __AllParameterSets
 
 ```
-New-DattoEDRSuppressionRulesLatestVersion [-Id] <string> [-WhatIf] [-Confirm]
+New-DattoEDRSuppressionRulesLatestVersion [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

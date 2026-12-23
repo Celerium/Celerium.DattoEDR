@@ -21,7 +21,7 @@ Check whether a model instance exists in the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRQuarantinedFilesExists [-Id] <string>
+Get-DattoEDRQuarantinedFilesExists [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

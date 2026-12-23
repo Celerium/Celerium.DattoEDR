@@ -22,6 +22,7 @@ Calls the POST method of the /api/PsaConfiguration/webhook/deactivate endpoint
 
 ```
 New-DattoEDRPsaConfigurationWebhookDeactivate [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

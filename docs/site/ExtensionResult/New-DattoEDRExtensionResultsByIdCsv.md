@@ -21,7 +21,7 @@ gets the csv version of an extension result
 ### __AllParameterSets
 
 ```
-New-DattoEDRExtensionResultsByIdCsv [-Id] <string> [-WhatIf] [-Confirm]
+New-DattoEDRExtensionResultsByIdCsv [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,13 +21,13 @@ Queries comments of Alert / Find a related item by id for comments
 ### List (Default)
 
 ```
-Get-DattoEDRAlertsComments [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRAlertsComments [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRAlertsComments [-Id] <string> [-Fk] <string>
+Get-DattoEDRAlertsComments [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

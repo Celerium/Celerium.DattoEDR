@@ -21,7 +21,7 @@ retrieves suppressions for agent
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsSuppressions
+Get-DattoEDRAgentsSuppressions [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Deletes all agents of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRLocationDetailsAgents [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRLocationDetailsAgents [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

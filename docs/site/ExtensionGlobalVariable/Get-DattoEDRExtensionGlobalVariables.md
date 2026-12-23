@@ -21,13 +21,13 @@ Find all instances of global variables with value columns decrypted / Find a mod
 ### List (Default)
 
 ```
-Get-DattoEDRExtensionGlobalVariables [-Filter <Object>] [-AllResults]
+Get-DattoEDRExtensionGlobalVariables [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRExtensionGlobalVariables [-Id] <string> [-Filter <Object>]
+Get-DattoEDRExtensionGlobalVariables [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

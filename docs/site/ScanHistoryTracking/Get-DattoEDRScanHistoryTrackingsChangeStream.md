@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-Get-DattoEDRScanHistoryTrackingsChangeStream [[-Options] <Object>]
+Get-DattoEDRScanHistoryTrackingsChangeStream [[-Options] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

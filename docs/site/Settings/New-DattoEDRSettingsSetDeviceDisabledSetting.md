@@ -22,6 +22,7 @@ Calls the POST method of the /api/Settings/setDeviceDisabledSetting endpoint
 
 ```
 New-DattoEDRSettingsSetDeviceDisabledSetting [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Calls the POST method of the /api/Settings/setDeviceOfflineEnabledSetting endpoi
 
 ```
 New-DattoEDRSettingsSetDeviceOfflineEnabledSetting [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

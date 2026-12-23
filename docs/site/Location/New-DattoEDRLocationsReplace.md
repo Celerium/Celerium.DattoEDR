@@ -21,7 +21,7 @@ Replace attributes for a model instance and persist it into the data source
 ### __AllParameterSets
 
 ```
-New-DattoEDRLocationsReplace [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+New-DattoEDRLocationsReplace [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

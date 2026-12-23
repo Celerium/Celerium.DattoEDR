@@ -21,7 +21,7 @@ Fetches belongsTo relation policy
 ### __AllParameterSets
 
 ```
-Get-DattoEDRResponseOverridePolicy [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRResponseOverridePolicy [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

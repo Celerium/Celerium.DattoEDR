@@ -22,6 +22,7 @@ enables or disables and sets uninstall token
 
 ```
 New-DattoEDRSettingsUpdateUninstallProtection [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Creates a new instance in versions of this model
 
 ```
 New-DattoEDRSuppressionRulesVersions [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

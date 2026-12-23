@@ -21,7 +21,7 @@ Gets progress of a task
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUserTasksProgress [-Id] <string>
+Get-DattoEDRUserTasksProgress [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

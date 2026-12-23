@@ -22,6 +22,7 @@ Delete a model instance by {{id}} from the data source
 
 ```
 Remove-DattoEDRSuppressionRulePublishHistoryById [-Id] <string> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

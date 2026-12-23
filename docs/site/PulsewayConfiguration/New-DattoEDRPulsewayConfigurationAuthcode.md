@@ -21,7 +21,7 @@ PULSEWAY callback endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRPulsewayConfigurationAuthcode [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPulsewayConfigurationAuthcode [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

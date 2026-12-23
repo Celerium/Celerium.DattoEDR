@@ -21,7 +21,7 @@ Counts versions of Rule
 ### __AllParameterSets
 
 ```
-Get-DattoEDRRulesVersionsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRRulesVersionsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

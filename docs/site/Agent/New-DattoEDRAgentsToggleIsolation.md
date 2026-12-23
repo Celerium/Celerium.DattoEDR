@@ -21,7 +21,7 @@ Isolate/RevertIsolate agent
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsToggleIsolation [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsToggleIsolation [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

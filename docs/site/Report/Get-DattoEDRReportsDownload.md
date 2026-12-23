@@ -21,7 +21,7 @@ downloads CSV data for a report
 ### __AllParameterSets
 
 ```
-Get-DattoEDRReportsDownload [-Id] <string>
+Get-DattoEDRReportsDownload [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

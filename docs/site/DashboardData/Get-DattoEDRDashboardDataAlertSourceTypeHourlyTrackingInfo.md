@@ -21,7 +21,7 @@ get alert source type tracking info
 ### __AllParameterSets
 
 ```
-Get-DattoEDRDashboardDataAlertSourceTypeHourlyTrackingInfo
+Get-DattoEDRDashboardDataAlertSourceTypeHourlyTrackingInfo [<CommonParameters>]
 ```
 
 ## ALIASES

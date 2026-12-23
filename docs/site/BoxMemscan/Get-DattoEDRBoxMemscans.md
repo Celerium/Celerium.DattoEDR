@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRBoxMemscans [-Filter <Object>] [-AllResults]
+Get-DattoEDRBoxMemscans [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRBoxMemscans [-Id] <string> [-Filter <Object>]
+Get-DattoEDRBoxMemscans [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ gets the latest version for a rule
 ### __AllParameterSets
 
 ```
-New-DattoEDRRuleVersionsDetail [-Id] <string> [-WhatIf] [-Confirm]
+New-DattoEDRRuleVersionsDetail [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

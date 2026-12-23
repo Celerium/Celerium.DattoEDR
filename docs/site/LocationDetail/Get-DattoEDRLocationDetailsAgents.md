@@ -22,12 +22,13 @@ Queries agents of LocationDetail / Find a related item by id for agents
 
 ```
 Get-DattoEDRLocationDetailsAgents [-Id] <string> [-Filter <Object>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRLocationDetailsAgents [-Id] <string> [-Fk] <string>
+Get-DattoEDRLocationDetailsAgents [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

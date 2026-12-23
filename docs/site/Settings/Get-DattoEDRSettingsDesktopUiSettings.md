@@ -21,7 +21,7 @@ retrieves desktop interface settings
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsDesktopUiSettings
+Get-DattoEDRSettingsDesktopUiSettings [<CommonParameters>]
 ```
 
 ## ALIASES

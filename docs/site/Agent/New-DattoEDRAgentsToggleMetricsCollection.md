@@ -22,6 +22,7 @@ Start/stop agent metrics collection
 
 ```
 New-DattoEDRAgentsToggleMetricsCollection [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

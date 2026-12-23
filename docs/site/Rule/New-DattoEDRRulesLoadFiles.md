@@ -21,7 +21,7 @@ Calls the POST method of the /api/Rules/loadFiles endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRRulesLoadFiles [-WhatIf] [-Confirm]
+New-DattoEDRRulesLoadFiles [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

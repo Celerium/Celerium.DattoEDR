@@ -21,7 +21,7 @@ Scan locations
 ### __AllParameterSets
 
 ```
-New-DattoEDRLocationsScan [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRLocationsScan [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

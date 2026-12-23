@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRScanHistoryTrackings [-Filter <Object>] [-AllResults]
+Get-DattoEDRScanHistoryTrackings [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRScanHistoryTrackings [-Id] <string> [-Filter <Object>]
+Get-DattoEDRScanHistoryTrackings [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

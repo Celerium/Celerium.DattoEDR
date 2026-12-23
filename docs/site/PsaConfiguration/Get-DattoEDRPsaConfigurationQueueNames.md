@@ -21,7 +21,7 @@ Calls the GET method of the /api/PsaConfiguration/queueNames endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationQueueNames
+Get-DattoEDRPsaConfigurationQueueNames [<CommonParameters>]
 ```
 
 ## ALIASES

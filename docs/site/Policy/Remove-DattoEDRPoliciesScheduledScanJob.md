@@ -21,7 +21,7 @@ Deletes all scheduledScanJob of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRPoliciesScheduledScanJob [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRPoliciesScheduledScanJob [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRScanExtensionInstances [-Filter <Object>] [-AllResults]
+Get-DattoEDRScanExtensionInstances [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRScanExtensionInstances [-Id] <string> [-Filter <Object>]
+Get-DattoEDRScanExtensionInstances [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

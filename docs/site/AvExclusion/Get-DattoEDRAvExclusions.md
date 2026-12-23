@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRAvExclusions [-Filter <Object>] [-AllResults]
+Get-DattoEDRAvExclusions [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRAvExclusions [-Id] <string> [-Filter <Object>]
+Get-DattoEDRAvExclusions [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

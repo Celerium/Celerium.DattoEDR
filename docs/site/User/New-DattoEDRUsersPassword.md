@@ -21,7 +21,7 @@ Changes the password for the user
 ### __AllParameterSets
 
 ```
-New-DattoEDRUsersPassword [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+New-DattoEDRUsersPassword [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

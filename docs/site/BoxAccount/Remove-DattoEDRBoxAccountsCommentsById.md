@@ -22,6 +22,7 @@ Delete a related item by id for comments
 
 ```
 Remove-DattoEDRBoxAccountsCommentsById [-Id] <string> [-Fk] <string> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

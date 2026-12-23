@@ -21,7 +21,7 @@ get agent status daily tracking info
 ### __AllParameterSets
 
 ```
-Get-DattoEDRDashboardDataAgentStatusDailyTrackingInfo [[-Filter] <Object>]
+Get-DattoEDRDashboardDataAgentStatusDailyTrackingInfo [[-Filter] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

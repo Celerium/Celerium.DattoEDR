@@ -21,7 +21,7 @@ Shows the DattoEDR base URI
 ### Index (Default)
 
 ```
-Get-DattoEDRBaseURI [-AndApiUri]
+Get-DattoEDRBaseURI [-AndApiUri] [<CommonParameters>]
 ```
 
 ## ALIASES

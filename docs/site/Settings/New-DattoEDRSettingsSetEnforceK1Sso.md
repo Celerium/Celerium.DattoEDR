@@ -21,7 +21,7 @@ sets K1 SSO enforcement setting
 ### __AllParameterSets
 
 ```
-New-DattoEDRSettingsSetEnforceK1Sso [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRSettingsSetEnforceK1Sso [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

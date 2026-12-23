@@ -21,7 +21,7 @@ Calls the POST method of the /api/Locations/moveLocations endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRLocationsMoveLocations [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRLocationsMoveLocations [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

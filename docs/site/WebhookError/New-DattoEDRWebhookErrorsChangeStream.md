@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-New-DattoEDRWebhookErrorsChangeStream [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRWebhookErrorsChangeStream [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

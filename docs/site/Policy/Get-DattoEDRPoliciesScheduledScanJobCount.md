@@ -21,7 +21,7 @@ Counts scheduledScanJob of Policy
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPoliciesScheduledScanJobCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRPoliciesScheduledScanJobCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

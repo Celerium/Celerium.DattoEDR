@@ -21,7 +21,7 @@ Scan Devices
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsScan [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsScan [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

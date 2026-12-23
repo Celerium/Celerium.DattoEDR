@@ -21,7 +21,7 @@ Deletes all agents of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRTargetsAgents [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRTargetsAgents [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

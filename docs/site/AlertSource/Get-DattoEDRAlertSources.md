@@ -21,7 +21,7 @@ Fetches alert source list
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAlertSources
+Get-DattoEDRAlertSources [<CommonParameters>]
 ```
 
 ## ALIASES

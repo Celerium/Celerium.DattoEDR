@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-New-DattoEDRUserTasksChangeStream [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRUserTasksChangeStream [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

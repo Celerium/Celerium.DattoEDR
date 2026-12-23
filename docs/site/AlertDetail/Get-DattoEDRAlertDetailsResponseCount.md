@@ -21,7 +21,7 @@ Counts response of AlertDetail
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAlertDetailsResponseCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRAlertDetailsResponseCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

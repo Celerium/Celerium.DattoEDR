@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-New-DattoEDRTableViewChangeStream [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRTableViewChangeStream [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

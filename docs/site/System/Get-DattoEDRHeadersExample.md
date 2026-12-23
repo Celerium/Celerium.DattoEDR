@@ -21,7 +21,7 @@ Calls the GET method of the /api/headers/example endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRHeadersExample
+Get-DattoEDRHeadersExample [<CommonParameters>]
 ```
 
 ## ALIASES

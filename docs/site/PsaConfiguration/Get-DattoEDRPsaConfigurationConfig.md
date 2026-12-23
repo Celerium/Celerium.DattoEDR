@@ -21,7 +21,7 @@ Fetches PSA configuration
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationConfig
+Get-DattoEDRPsaConfigurationConfig [<CommonParameters>]
 ```
 
 ## ALIASES

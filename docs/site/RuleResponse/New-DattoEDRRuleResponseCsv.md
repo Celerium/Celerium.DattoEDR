@@ -21,7 +21,7 @@ Downloads CSV data for the specified filter
 ### __AllParameterSets
 
 ```
-New-DattoEDRRuleResponseCsv [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRRuleResponseCsv [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

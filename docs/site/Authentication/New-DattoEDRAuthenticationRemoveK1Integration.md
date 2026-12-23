@@ -21,7 +21,7 @@ removes itc integration
 ### __AllParameterSets
 
 ```
-New-DattoEDRAuthenticationRemoveK1Integration [-WhatIf] [-Confirm]
+New-DattoEDRAuthenticationRemoveK1Integration [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

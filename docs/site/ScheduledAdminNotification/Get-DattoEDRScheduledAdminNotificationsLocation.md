@@ -22,6 +22,7 @@ Fetches belongsTo relation location
 
 ```
 Get-DattoEDRScheduledAdminNotificationsLocation [-Id] <string> [-Refresh <bool>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

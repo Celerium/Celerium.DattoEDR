@@ -21,7 +21,7 @@ Calls the GET method of the /api/PsaConfiguration/accounts endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationAccounts
+Get-DattoEDRPsaConfigurationAccounts [<CommonParameters>]
 ```
 
 ## ALIASES

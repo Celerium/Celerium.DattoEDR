@@ -21,7 +21,7 @@ get alert source type daily tracking info
 ### __AllParameterSets
 
 ```
-Get-DattoEDRDashboardDataAlertSourceTypeDailyTrackingInfo [[-Filter] <Object>]
+Get-DattoEDRDashboardDataAlertSourceTypeDailyTrackingInfo [[-Filter] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

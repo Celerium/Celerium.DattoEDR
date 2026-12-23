@@ -21,7 +21,7 @@ Creates a new instance in agent of this model
 ### __AllParameterSets
 
 ```
-New-DattoEDRAlertsAllAgent [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAlertsAllAgent [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

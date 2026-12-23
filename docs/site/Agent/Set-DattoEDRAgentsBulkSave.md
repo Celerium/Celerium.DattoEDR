@@ -21,7 +21,7 @@ Updates array of agents
 ### __AllParameterSets
 
 ```
-Set-DattoEDRAgentsBulkSave [-Data] <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRAgentsBulkSave [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

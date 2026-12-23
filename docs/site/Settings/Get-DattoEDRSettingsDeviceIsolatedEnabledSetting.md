@@ -21,7 +21,7 @@ Calls the GET method of the /api/Settings/getDeviceIsolatedEnabledSetting endpoi
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsDeviceIsolatedEnabledSetting
+Get-DattoEDRSettingsDeviceIsolatedEnabledSetting [<CommonParameters>]
 ```
 
 ## ALIASES

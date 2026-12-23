@@ -21,7 +21,7 @@ Fetches belongsTo relation author
 ### __AllParameterSets
 
 ```
-Get-DattoEDRRulePublishHistoryAuthor [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRRulePublishHistoryAuthor [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Counts comments of BoxMemscan
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBoxMemscansCommentsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRBoxMemscansCommentsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

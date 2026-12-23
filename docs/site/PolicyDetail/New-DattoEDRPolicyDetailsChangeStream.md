@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-New-DattoEDRPolicyDetailsChangeStream [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPolicyDetailsChangeStream [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

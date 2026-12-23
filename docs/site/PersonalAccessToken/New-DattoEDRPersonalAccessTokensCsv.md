@@ -21,7 +21,7 @@ Downloads CSV data for the specified filter
 ### __AllParameterSets
 
 ```
-New-DattoEDRPersonalAccessTokensCsv [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPersonalAccessTokensCsv [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

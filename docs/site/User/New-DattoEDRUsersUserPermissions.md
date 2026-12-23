@@ -22,6 +22,7 @@ Creates a new instance in userPermissions of this model
 
 ```
 New-DattoEDRUsersUserPermissions [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

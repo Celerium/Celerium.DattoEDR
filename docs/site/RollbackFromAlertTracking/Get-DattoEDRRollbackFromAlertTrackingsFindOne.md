@@ -21,7 +21,7 @@ Find first instance of the model matched by filter from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRRollbackFromAlertTrackingsFindOne [[-Filter] <Object>]
+Get-DattoEDRRollbackFromAlertTrackingsFindOne [[-Filter] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

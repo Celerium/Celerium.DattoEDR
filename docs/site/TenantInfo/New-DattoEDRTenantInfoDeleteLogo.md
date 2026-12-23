@@ -21,7 +21,7 @@ Deletes current logo
 ### __AllParameterSets
 
 ```
-New-DattoEDRTenantInfoDeleteLogo [-WhatIf] [-Confirm]
+New-DattoEDRTenantInfoDeleteLogo [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Marks a job as failed
 
 ```
 New-DattoEDRJobsFail [-Name] <string> [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

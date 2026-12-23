@@ -21,7 +21,7 @@ Publishes active rules to S3
 ### __AllParameterSets
 
 ```
-New-DattoEDRRulesPublish [-WhatIf] [-Confirm]
+New-DattoEDRRulesPublish [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

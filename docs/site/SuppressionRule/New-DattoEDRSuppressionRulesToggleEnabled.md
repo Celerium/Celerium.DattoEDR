@@ -21,7 +21,7 @@ Calls the POST method of the /api/SuppressionRules/toggleEnabled endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRSuppressionRulesToggleEnabled [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRSuppressionRulesToggleEnabled [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

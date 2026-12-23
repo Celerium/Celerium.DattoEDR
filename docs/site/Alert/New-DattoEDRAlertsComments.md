@@ -21,7 +21,7 @@ Creates a new instance in comments of this model
 ### __AllParameterSets
 
 ```
-New-DattoEDRAlertsComments [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAlertsComments [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

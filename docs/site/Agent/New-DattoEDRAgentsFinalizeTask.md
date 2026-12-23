@@ -21,7 +21,7 @@ Signals a task has completed or failed
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsFinalizeTask [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsFinalizeTask [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

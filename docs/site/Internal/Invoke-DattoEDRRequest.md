@@ -23,7 +23,7 @@ Makes an API request to DattoEDR
 ```
 Invoke-DattoEDRRequest [[-Method] <string>] [-ResourceURI] <string> [[-UriFilter] <hashtable>]
  [[-MultiValueParameter] <string[]>] [[-Headers] <hashtable>] [[-Data] <Object>] [[-PageSize] <int>]
- [-AllResults] [-Destructive]
+ [-AllResults] [-Destructive] [<CommonParameters>]
 ```
 
 ## ALIASES

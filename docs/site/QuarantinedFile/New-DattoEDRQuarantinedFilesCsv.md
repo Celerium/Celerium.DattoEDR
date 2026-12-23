@@ -21,7 +21,7 @@ Downloads CSV data for the specified filter
 ### __AllParameterSets
 
 ```
-New-DattoEDRQuarantinedFilesCsv [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRQuarantinedFilesCsv [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

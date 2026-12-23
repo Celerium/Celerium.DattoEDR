@@ -21,7 +21,7 @@ Checks current PSA configuration whether it is complete
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationCheckConfig
+Get-DattoEDRPsaConfigurationCheckConfig [<CommonParameters>]
 ```
 
 ## ALIASES

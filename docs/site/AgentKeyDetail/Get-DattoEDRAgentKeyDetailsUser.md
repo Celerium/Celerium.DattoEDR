@@ -21,7 +21,7 @@ Fetches belongsTo relation user
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentKeyDetailsUser [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRAgentKeyDetailsUser [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

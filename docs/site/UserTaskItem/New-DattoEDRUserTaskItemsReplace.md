@@ -22,6 +22,7 @@ Replace attributes for a model instance and persist it into the data source
 
 ```
 New-DattoEDRUserTaskItemsReplace [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

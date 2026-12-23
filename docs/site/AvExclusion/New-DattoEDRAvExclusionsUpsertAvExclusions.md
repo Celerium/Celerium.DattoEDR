@@ -22,6 +22,7 @@ Calls the POST method of the /api/AvExclusions/upsertAvExclusions endpoint
 
 ```
 New-DattoEDRAvExclusionsUpsertAvExclusions [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Reset password for a user with email
 ### __AllParameterSets
 
 ```
-New-DattoEDRUsersReset [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRUsersReset [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

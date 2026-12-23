@@ -21,7 +21,7 @@ Deletes all actions of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRRulesActions [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRRulesActions [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

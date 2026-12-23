@@ -21,7 +21,7 @@ retrieves automatic file analysis settings
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsAutomaticFileAnalysisSettings
+Get-DattoEDRSettingsAutomaticFileAnalysisSettings [<CommonParameters>]
 ```
 
 ## ALIASES

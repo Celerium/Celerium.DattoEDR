@@ -21,13 +21,13 @@ Find all instances of the model matched by filter from the data source / Find a 
 ### List (Default)
 
 ```
-Get-DattoEDRUserCommentMetadata [-Filter <Object>] [-AllResults]
+Get-DattoEDRUserCommentMetadata [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRUserCommentMetadata [-Id] <string> [-Filter <Object>]
+Get-DattoEDRUserCommentMetadata [-Id] <string> [-Filter <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

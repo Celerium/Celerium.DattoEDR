@@ -21,7 +21,7 @@ Calls the GET method of the /api/headers/authorization endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRHeadersAuthorization
+Get-DattoEDRHeadersAuthorization [<CommonParameters>]
 ```
 
 ## ALIASES

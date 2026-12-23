@@ -21,7 +21,7 @@ Counts versions of Extension
 ### __AllParameterSets
 
 ```
-Get-DattoEDRExtensionsVersionsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRExtensionsVersionsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Check whether a model instance exists in the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRWebhooksExists [-Id] <string>
+Get-DattoEDRWebhooksExists [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

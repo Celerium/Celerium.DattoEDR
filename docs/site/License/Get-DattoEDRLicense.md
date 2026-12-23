@@ -21,7 +21,7 @@ Retrieves license information
 ### __AllParameterSets
 
 ```
-Get-DattoEDRLicense
+Get-DattoEDRLicense [<CommonParameters>]
 ```
 
 ## ALIASES

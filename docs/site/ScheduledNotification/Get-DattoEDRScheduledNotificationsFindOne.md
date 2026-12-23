@@ -21,7 +21,7 @@ Find first instance of the model matched by filter from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRScheduledNotificationsFindOne [[-Filter] <Object>]
+Get-DattoEDRScheduledNotificationsFindOne [[-Filter] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

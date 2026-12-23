@@ -21,7 +21,7 @@ Set server URL and alert options for PULSEWAY integration
 ### __AllParameterSets
 
 ```
-New-DattoEDRPulsewayConfigurationConnect [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRPulsewayConfigurationConnect [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

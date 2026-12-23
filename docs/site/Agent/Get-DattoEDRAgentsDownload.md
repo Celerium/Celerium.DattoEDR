@@ -21,7 +21,7 @@ title: Get-DattoEDRAgentsDownload
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsDownload
+Get-DattoEDRAgentsDownload [<CommonParameters>]
 ```
 
 ## ALIASES

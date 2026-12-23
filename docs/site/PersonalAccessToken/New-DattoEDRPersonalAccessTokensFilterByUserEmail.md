@@ -22,6 +22,7 @@ Calls the POST method of the /api/PersonalAccessTokens/filterByUserEmail endpoin
 
 ```
 New-DattoEDRPersonalAccessTokensFilterByUserEmail [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

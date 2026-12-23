@@ -22,12 +22,13 @@ Queries comments of AlertDetail / Find a related item by id for comments
 
 ```
 Get-DattoEDRAlertDetailsComments [-Id] <string> [-Filter <Object>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRAlertDetailsComments [-Id] <string> [-Fk] <string>
+Get-DattoEDRAlertDetailsComments [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,13 +21,13 @@ Patch an existing model instance or insert a new one into the data source / Patc
 ### List (Default)
 
 ```
-Set-DattoEDRReportsPatch -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRReportsPatch -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Set-DattoEDRReportsPatch [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRReportsPatch [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

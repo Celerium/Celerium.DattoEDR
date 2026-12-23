@@ -21,7 +21,7 @@ sets k1 group mapping, fields: k1GroupId, edrRole [admin,analyst]
 ### __AllParameterSets
 
 ```
-New-DattoEDRAuthenticationK1GroupMapping [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAuthenticationK1GroupMapping [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

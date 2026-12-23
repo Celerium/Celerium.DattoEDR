@@ -21,7 +21,7 @@ Calls the POST method of the /api/ResponseOverride/bulk-update endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRResponseOverrideBulkUpdate [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRResponseOverrideBulkUpdate [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Test PSA connection with current configuration
 ### __AllParameterSets
 
 ```
-Get-DattoEDRVsaConfigurationCheckConnection
+Get-DattoEDRVsaConfigurationCheckConnection [<CommonParameters>]
 ```
 
 ## ALIASES

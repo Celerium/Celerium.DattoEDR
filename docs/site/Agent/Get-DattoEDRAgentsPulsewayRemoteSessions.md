@@ -21,7 +21,7 @@ Get remote sessions for Pulseway agent
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsPulsewayRemoteSessions [-Id] <string>
+Get-DattoEDRAgentsPulsewayRemoteSessions [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

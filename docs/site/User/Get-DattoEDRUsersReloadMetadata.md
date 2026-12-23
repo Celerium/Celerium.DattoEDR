@@ -21,7 +21,7 @@ Reloads token from authweb, updates user metadata
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUsersReloadMetadata [-Id] <string> [-WhatIf] [-Confirm]
+Get-DattoEDRUsersReloadMetadata [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

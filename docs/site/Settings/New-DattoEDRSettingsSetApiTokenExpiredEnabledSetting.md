@@ -22,6 +22,7 @@ Calls the POST method of the /api/Settings/setApiTokenExpiredEnabledSetting endp
 
 ```
 New-DattoEDRSettingsSetApiTokenExpiredEnabledSetting [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

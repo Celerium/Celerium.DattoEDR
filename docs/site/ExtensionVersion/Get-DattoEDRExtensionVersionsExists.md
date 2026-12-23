@@ -21,7 +21,7 @@ Check whether a model instance exists in the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRExtensionVersionsExists [-Id] <string>
+Get-DattoEDRExtensionVersionsExists [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

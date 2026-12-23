@@ -22,12 +22,14 @@ Patch an existing model instance or insert a new one into the data source / Patc
 
 ```
 Set-DattoEDRScheduledAdminNotificationsPatch -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Set-DattoEDRScheduledAdminNotificationsPatch [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

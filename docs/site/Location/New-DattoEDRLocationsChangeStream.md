@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-New-DattoEDRLocationsChangeStream [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRLocationsChangeStream [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

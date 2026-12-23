@@ -21,7 +21,7 @@ Cancels a task
 ### __AllParameterSets
 
 ```
-New-DattoEDRUserTasksCancel [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+New-DattoEDRUserTasksCancel [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

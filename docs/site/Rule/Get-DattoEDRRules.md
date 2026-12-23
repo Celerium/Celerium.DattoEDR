@@ -21,13 +21,13 @@ Calls the GET method of the /api/Rules endpoint / Calls the GET method of the /a
 ### List (Default)
 
 ```
-Get-DattoEDRRules
+Get-DattoEDRRules [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRRules [-Id] <string>
+Get-DattoEDRRules [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

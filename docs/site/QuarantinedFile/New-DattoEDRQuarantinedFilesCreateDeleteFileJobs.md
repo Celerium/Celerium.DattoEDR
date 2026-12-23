@@ -22,6 +22,7 @@ creates agent jobs to delete quarantined files
 
 ```
 New-DattoEDRQuarantinedFilesCreateDeleteFileJobs [[-Where] <Object>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

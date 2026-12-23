@@ -22,6 +22,7 @@ removes k1 group mapping
 
 ```
 Remove-DattoEDRAuthenticationK1GroupMapping [[-Id] <string>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

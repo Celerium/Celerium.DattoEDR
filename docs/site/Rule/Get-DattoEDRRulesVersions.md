@@ -21,13 +21,13 @@ Queries versions of Rule / Find a related item by id for versions
 ### List (Default)
 
 ```
-Get-DattoEDRRulesVersions [-Id] <string> [-Filter <Object>] [-AllResults]
+Get-DattoEDRRulesVersions [-Id] <string> [-Filter <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRRulesVersions [-Id] <string> [-Fk] <string>
+Get-DattoEDRRulesVersions [-Id] <string> [-Fk] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

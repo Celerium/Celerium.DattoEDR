@@ -22,6 +22,7 @@ Update instances of the model matched by {{where}} from the data source
 
 ```
 New-DattoEDROrganizationDetailsUpdate [-Data] <Object> [[-Where] <Object>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

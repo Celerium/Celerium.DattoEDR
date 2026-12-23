@@ -21,7 +21,7 @@ Deletes all userActivity of this model
 ### __AllParameterSets
 
 ```
-Remove-DattoEDRUsersUserActivity [-Id] <string> [-WhatIf] [-Confirm]
+Remove-DattoEDRUsersUserActivity [-Id] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

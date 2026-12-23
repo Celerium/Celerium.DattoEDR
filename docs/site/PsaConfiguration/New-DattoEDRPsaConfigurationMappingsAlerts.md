@@ -22,6 +22,7 @@ Calls the POST method of the /api/PsaConfiguration/mappings/alerts endpoint
 
 ```
 New-DattoEDRPsaConfigurationMappingsAlerts [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

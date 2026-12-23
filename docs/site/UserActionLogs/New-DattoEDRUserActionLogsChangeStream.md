@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-New-DattoEDRUserActionLogsChangeStream [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRUserActionLogsChangeStream [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Checks current BMI configuration whether it is complete
 ### __AllParameterSets
 
 ```
-Get-DattoEDRBmsConfigurationCheckConfig
+Get-DattoEDRBmsConfigurationCheckConfig [<CommonParameters>]
 ```
 
 ## ALIASES

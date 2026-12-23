@@ -21,7 +21,7 @@ Update questions for EDR AI Assist
 ### __AllParameterSets
 
 ```
-New-DattoEDREdrAiAssistsUpdateQuestions [-WhatIf] [-Confirm]
+New-DattoEDREdrAiAssistsUpdateQuestions [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

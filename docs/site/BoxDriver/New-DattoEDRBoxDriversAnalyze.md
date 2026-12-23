@@ -21,7 +21,7 @@ Submits all files for advanced analysis that match the where condition up to a m
 ### __AllParameterSets
 
 ```
-New-DattoEDRBoxDriversAnalyze [[-Where] <Object>] [-WhatIf] [-Confirm]
+New-DattoEDRBoxDriversAnalyze [[-Where] <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

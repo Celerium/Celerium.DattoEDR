@@ -22,7 +22,7 @@ disables a policy for a location
 
 ```
 New-DattoEDRPoliciesDisableForOrganizationByOrganizationId [-OrganizationId] <string> -Data <Object>
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

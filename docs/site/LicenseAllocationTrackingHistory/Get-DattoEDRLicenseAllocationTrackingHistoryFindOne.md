@@ -21,7 +21,7 @@ Find first instance of the model matched by filter from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRLicenseAllocationTrackingHistoryFindOne [[-Filter] <Object>]
+Get-DattoEDRLicenseAllocationTrackingHistoryFindOne [[-Filter] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

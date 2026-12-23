@@ -21,7 +21,7 @@ retrieves RestrictNonUsPersonnel setting
 ### __AllParameterSets
 
 ```
-Get-DattoEDRSettingsRestrictNonUsPersonnel
+Get-DattoEDRSettingsRestrictNonUsPersonnel [<CommonParameters>]
 ```
 
 ## ALIASES

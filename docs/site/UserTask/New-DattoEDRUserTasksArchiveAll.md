@@ -21,7 +21,7 @@ Archives all tasks
 ### __AllParameterSets
 
 ```
-New-DattoEDRUserTasksArchiveAll [-WhatIf] [-Confirm]
+New-DattoEDRUserTasksArchiveAll [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

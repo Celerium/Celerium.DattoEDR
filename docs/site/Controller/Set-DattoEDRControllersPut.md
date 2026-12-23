@@ -21,13 +21,13 @@ Replace an existing model instance or insert a new one into the data source / Re
 ### List (Default)
 
 ```
-Set-DattoEDRControllersPut -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRControllersPut -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Set-DattoEDRControllersPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+Set-DattoEDRControllersPut [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

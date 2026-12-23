@@ -21,7 +21,7 @@ Create a change stream
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUninstallTokensTrackingsChangeStream [[-Options] <Object>]
+Get-DattoEDRUninstallTokensTrackingsChangeStream [[-Options] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

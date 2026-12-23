@@ -22,6 +22,7 @@ Fetches belongsTo relation suppression_rule
 
 ```
 Get-DattoEDRSuppressionRuleVersionsSuppressionRule [-Id] <string> [-Refresh <bool>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

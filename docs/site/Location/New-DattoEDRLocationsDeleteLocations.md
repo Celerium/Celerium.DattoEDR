@@ -21,7 +21,7 @@ Calls the POST method of the /api/Locations/deleteLocations endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRLocationsDeleteLocations [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRLocationsDeleteLocations [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

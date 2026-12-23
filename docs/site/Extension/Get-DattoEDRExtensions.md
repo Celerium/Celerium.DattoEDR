@@ -21,13 +21,13 @@ Calls the GET method of the /api/Extensions endpoint / Calls the GET method of t
 ### List (Default)
 
 ```
-Get-DattoEDRExtensions
+Get-DattoEDRExtensions [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-DattoEDRExtensions [-Id] <string>
+Get-DattoEDRExtensions [-Id] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ create ransomware alert
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsAlert [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsAlert [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

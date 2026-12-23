@@ -21,7 +21,7 @@ Find first instance of the model matched by filter from the data source
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentJobsFindOne [[-Filter] <Object>]
+Get-DattoEDRAgentJobsFindOne [[-Filter] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

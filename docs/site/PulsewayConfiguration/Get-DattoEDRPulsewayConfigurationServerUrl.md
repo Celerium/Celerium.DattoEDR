@@ -21,7 +21,7 @@ Fetches PULSEWAY server domain
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPulsewayConfigurationServerUrl
+Get-DattoEDRPulsewayConfigurationServerUrl [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ retrieves compatibility for agent by type
 ### __AllParameterSets
 
 ```
-Get-DattoEDRAgentsCompatibilityByType [-Type] <string>
+Get-DattoEDRAgentsCompatibilityByType [-Type] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

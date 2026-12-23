@@ -22,6 +22,7 @@ generates uninstall token on server for organization and updates uninstall prote
 
 ```
 New-DattoEDRUninstallTokensTrackingsGenerateUninstallToken [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

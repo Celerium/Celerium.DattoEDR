@@ -21,7 +21,7 @@ Calls the POST method of the /api/SuppressionRules endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRSuppressionRules [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRSuppressionRules [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Calls the POST method of the /api/BmsConfiguration/config endpoint
 ### __AllParameterSets
 
 ```
-New-DattoEDRBmsConfigurationConfig [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRBmsConfigurationConfig [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

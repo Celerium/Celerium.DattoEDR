@@ -22,6 +22,7 @@ Creates a new instance in response of this model
 
 ```
 New-DattoEDRAlertsArchiveResponse [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Fetches belongsTo relation author
 
 ```
 Get-DattoEDRSuppressionRulePublishHistoryAuthor [-Id] <string> [-Refresh <bool>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

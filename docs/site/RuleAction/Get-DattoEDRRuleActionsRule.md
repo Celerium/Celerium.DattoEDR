@@ -21,7 +21,7 @@ Fetches belongsTo relation rule
 ### __AllParameterSets
 
 ```
-Get-DattoEDRRuleActionsRule [-Id] <string> [-Refresh <bool>]
+Get-DattoEDRRuleActionsRule [-Id] <string> [-Refresh <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES

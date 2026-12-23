@@ -22,6 +22,7 @@ Creates a new instance in scheduledScanJob of this model
 
 ```
 New-DattoEDRPolicyDetailsScheduledScanJob [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

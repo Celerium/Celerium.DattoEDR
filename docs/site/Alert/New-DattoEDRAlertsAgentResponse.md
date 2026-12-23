@@ -22,6 +22,7 @@ Handles AV alert agent response actions
 
 ```
 New-DattoEDRAlertsAgentResponse [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

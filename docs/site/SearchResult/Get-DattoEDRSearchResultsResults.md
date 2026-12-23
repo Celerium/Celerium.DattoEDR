@@ -22,7 +22,7 @@ Returns search results
 
 ```
 Get-DattoEDRSearchResultsResults [[-Page] <long>] [[-PageSize] <long>] [[-SearchRequestId] <string>]
- [[-SortField] <string>] [[-SortOrder] <string>]
+ [[-SortField] <string>] [[-SortOrder] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

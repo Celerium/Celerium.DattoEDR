@@ -22,6 +22,7 @@ creates agent jobs to restore quarantined files
 
 ```
 New-DattoEDRQuarantinedFilesCreateRestoreFileJobs [[-Where] <Object>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

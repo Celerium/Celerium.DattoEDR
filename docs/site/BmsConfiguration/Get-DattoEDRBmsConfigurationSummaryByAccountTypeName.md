@@ -22,6 +22,7 @@ Calls the GET method of the /api/BmsConfiguration/summaryByAccountTypeName endpo
 
 ```
 Get-DattoEDRBmsConfigurationSummaryByAccountTypeName [-AccountTypeName] <string>
+ [<CommonParameters>]
 ```
 
 ## ALIASES

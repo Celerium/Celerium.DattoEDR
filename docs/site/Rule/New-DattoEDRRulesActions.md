@@ -21,7 +21,7 @@ Creates a new instance in actions of this model
 ### __AllParameterSets
 
 ```
-New-DattoEDRRulesActions [-Id] <string> -Data <Object> [-WhatIf] [-Confirm]
+New-DattoEDRRulesActions [-Id] <string> -Data <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

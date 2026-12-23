@@ -22,6 +22,7 @@ Removes the stored DattoEDR configuration folder
 
 ```
 Remove-DattoEDRModuleSettings [[-DattoEDRConfigPath] <string>] [-AndVariables] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

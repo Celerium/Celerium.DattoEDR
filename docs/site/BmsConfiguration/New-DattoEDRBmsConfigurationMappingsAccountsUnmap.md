@@ -22,6 +22,7 @@ Calls the POST method of the /api/BmsConfiguration/mappings/accounts/unmap endpo
 
 ```
 New-DattoEDRBmsConfigurationMappingsAccountsUnmap [-Data] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

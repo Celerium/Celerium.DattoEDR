@@ -22,7 +22,7 @@ Confirm a user registration with identity verification token
 
 ```
 Get-DattoEDRUsersConfirm [-Token] <string> [-Uid] <string> [[-Redirect] <string>] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ executes an extension response
 ### __AllParameterSets
 
 ```
-New-DattoEDRExtensionResponsesExecute [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRExtensionResponsesExecute [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

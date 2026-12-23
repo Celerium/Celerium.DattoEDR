@@ -21,7 +21,7 @@ Counts userPermissions of UserIdentity
 ### __AllParameterSets
 
 ```
-Get-DattoEDRUsersUserPermissionsCount [-Id] <string> [-Where <Object>]
+Get-DattoEDRUsersUserPermissionsCount [-Id] <string> [-Where <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES

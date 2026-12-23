@@ -21,7 +21,7 @@ Calls the GET method of the /api/PsaConfiguration/alertFields endpoint
 ### __AllParameterSets
 
 ```
-Get-DattoEDRPsaConfigurationAlertFields
+Get-DattoEDRPsaConfigurationAlertFields [<CommonParameters>]
 ```
 
 ## ALIASES

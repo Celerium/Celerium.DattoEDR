@@ -21,7 +21,7 @@ Assigns one more agents to a location
 ### __AllParameterSets
 
 ```
-New-DattoEDRAgentsAssignTarget [-Data] <Object> [-WhatIf] [-Confirm]
+New-DattoEDRAgentsAssignTarget [-Data] <Object> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ get historical tracking info
 ### __AllParameterSets
 
 ```
-Get-DattoEDRDashboardDataHistoricalTrackingInfo [[-Filter] <Object>]
+Get-DattoEDRDashboardDataHistoricalTrackingInfo [[-Filter] <Object>] [<CommonParameters>]
 ```
 
 ## ALIASES
